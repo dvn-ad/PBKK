@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1796255761;_ci_previous_url|s:47:"http://localhost:8082/nilai?tahun_akademik_id=0";user|a:5:{s:2:"id";i:1;s:4:"name";s:20:"Administrator SIAKAD";s:5:"email";s:15:"admin@pbkk.test";s:4:"role";s:5:"admin";s:6:"ref_id";N;}success|s:31:"Data pengguna berhasil dihapus.";__ci_vars|a:1:{s:7:"success";s:3:"old";}

@@ -1,0 +1,84 @@
+- generic [active] [ref=f3e1]:
+  - navigation [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "TIKETIN" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f3e5]:
+        - list [ref=f3e6]:
+          - listitem [ref=f3e7]:
+            - link " Beranda" [ref=f3e8] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f3e9]: 
+              - text: Beranda
+          - listitem [ref=f3e10]:
+            - link " Acara" [ref=f3e11] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=f3e12]: 
+              - text: Acara
+        - list [ref=f3e13]:
+          - listitem [ref=f3e14]:
+            - link " Masuk" [ref=f3e15] [cursor=pointer]:
+              - /url: /login
+              - generic [ref=f3e16]: 
+              - text: Masuk
+          - listitem [ref=f3e17]:
+            - link " Daftar" [ref=f3e18] [cursor=pointer]:
+              - /url: /register
+              - generic [ref=f3e19]: 
+              - text: Daftar
+  - main [ref=f3e20]:
+    - generic [ref=f3e21]:
+      - img "Seminar Teknologi 2026" [ref=f3e23]
+      - generic [ref=f3e24]:
+        - heading "Seminar Teknologi 2026" [level=2] [ref=f3e25]
+        - paragraph [ref=f3e26]: Seminar tahunan tentang tren kecerdasan artifisial, cloud computing, dan keamanan siber bersama praktisi industri.
+        - list [ref=f3e27]:
+          - listitem [ref=f3e28]:
+            - generic [ref=f3e29]: 
+            - strong [ref=f3e30]: "Tanggal:"
+            - text: 2027-01-20
+          - listitem [ref=f3e31]:
+            - generic [ref=f3e32]: 
+            - strong [ref=f3e33]: "Waktu:"
+            - text: 09:00:00 s/d 15:00:00
+          - listitem [ref=f3e34]:
+            - generic [ref=f3e35]: 
+            - strong [ref=f3e36]: "Lokasi:"
+            - text: Gedung Innovation Center, Jl. Teknologi No. 10, Surabaya
+          - listitem [ref=f3e37]:
+            - generic [ref=f3e38]: 
+            - strong [ref=f3e39]: "Kategori:"
+            - text: "-"
+          - listitem [ref=f3e40]:
+            - generic [ref=f3e41]: 
+            - strong [ref=f3e42]: "Penyelenggara:"
+            - text: "-"
+    - generic [ref=f3e44]:
+      - heading "Kategori Tiket" [level=4] [ref=f3e45]
+      - generic [ref=f3e46]:
+        - generic [ref=f3e49]:
+          - generic [ref=f3e50]:
+            - heading "Early Bird" [level=5] [ref=f3e51]
+            - generic [ref=f3e52]: 50 Tersisa
+          - generic [ref=f3e53]: Rp75.000
+          - link "Pesan" [ref=f3e54] [cursor=pointer]:
+            - /url: /events/3/book?ticket_category_id=5
+        - generic [ref=f3e57]:
+          - generic [ref=f3e58]:
+            - heading "Regular" [level=5] [ref=f3e59]
+            - generic [ref=f3e60]: 100 Tersisa
+          - generic [ref=f3e61]: Rp150.000
+          - link "Pesan" [ref=f3e62] [cursor=pointer]:
+            - /url: /events/3/book?ticket_category_id=6
+        - generic [ref=f3e65]:
+          - generic [ref=f3e66]:
+            - heading "VIP" [level=5] [ref=f3e67]
+            - generic [ref=f3e68]: 28 Tersisa
+          - generic [ref=f3e69]: Rp300.000
+          - link "Pesan" [ref=f3e70] [cursor=pointer]:
+            - /url: /events/3/book?ticket_category_id=7
+  - contentinfo [ref=f3e71]:
+    - generic [ref=f3e72]:
+      - text: © 2026
+      - strong [ref=f3e73]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

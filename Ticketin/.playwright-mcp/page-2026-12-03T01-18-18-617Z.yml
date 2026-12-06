@@ -1,0 +1,58 @@
+- generic [active] [ref=f1e1]:
+  - navigation [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "TIKETIN" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f1e5]:
+        - list [ref=f1e6]:
+          - listitem [ref=f1e7]:
+            - link " Beranda" [ref=f1e8] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f1e9]: 
+              - text: Beranda
+          - listitem [ref=f1e10]:
+            - link " Acara" [ref=f1e11] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=f1e12]: 
+              - text: Acara
+        - list [ref=f1e13]:
+          - listitem [ref=f1e14]:
+            - link " Petugas" [ref=f1e15] [cursor=pointer]:
+              - /url: /officer/dashboard
+              - generic [ref=f1e16]: 
+              - text: Petugas
+          - listitem [ref=f1e17]:
+            - button " Logout" [ref=f1e19] [cursor=pointer]:
+              - generic [ref=f1e20]: 
+              - text: Logout
+  - main [ref=f1e21]:
+    - heading "Dashboard Petugas" [level=2] [ref=f1e22]
+    - generic [ref=f1e23]:
+      - generic [ref=f1e25]:
+        - generic [ref=f1e26]: "2"
+        - generic [ref=f1e27]: Total Check-in Hari Ini
+      - generic [ref=f1e29]:
+        - generic [ref=f1e30]: "1"
+        - generic [ref=f1e31]: Tiket Valid
+      - generic [ref=f1e33]:
+        - generic [ref=f1e34]: "3"
+        - generic [ref=f1e35]: Telah Check-in
+    - generic [ref=f1e37]:
+      - heading "Validasi Tiket" [level=5] [ref=f1e38]
+      - paragraph [ref=f1e39]:
+        - text: Gunakan menu
+        - strong [ref=f1e40]: Scan QR
+        - text: di sebelah kiri untuk memindai dan memvalidasi tiket peserta.
+      - link " Buka Scanner QR" [ref=f1e41] [cursor=pointer]:
+        - /url: /officer/scan
+        - generic [ref=f1e42]: 
+        - text: Buka Scanner QR
+      - link " Riwayat Check-in" [ref=f1e43] [cursor=pointer]:
+        - /url: /officer/history
+        - generic [ref=f1e44]: 
+        - text: Riwayat Check-in
+  - contentinfo [ref=f1e45]:
+    - generic [ref=f1e46]:
+      - text: © 2026
+      - strong [ref=f1e47]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

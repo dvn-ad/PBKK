@@ -1,0 +1,91 @@
+- generic [active] [ref=f2e1]:
+  - navigation [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - link "TIKETIN" [ref=f2e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f2e5]:
+        - list [ref=f2e6]:
+          - listitem [ref=f2e7]:
+            - link " Beranda" [ref=f2e8] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f2e9]: 
+              - text: Beranda
+          - listitem [ref=f2e10]:
+            - link " Acara" [ref=f2e11] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=f2e12]: 
+              - text: Acara
+        - list [ref=f2e13]:
+          - listitem [ref=f2e14]:
+            - link " Tiket Saya" [ref=f2e15] [cursor=pointer]:
+              - /url: /customer/dashboard
+              - generic [ref=f2e16]: 
+              - text: Tiket Saya
+          - listitem [ref=f2e17]:
+            - button " Logout" [ref=f2e19] [cursor=pointer]:
+              - generic [ref=f2e20]: 
+              - text: Logout
+  - main [ref=f2e21]:
+    - heading "Tiket Saya" [level=2] [ref=f2e22]
+    - generic [ref=f2e23]:
+      - generic [ref=f2e26]:
+        - img "QR TKT20261203A" [ref=f2e28]
+        - heading "VIP" [level=5] [ref=f2e29]
+        - paragraph [ref=f2e30]:
+          - generic [ref=f2e31]: 
+          - text: TKT20261203A |
+          - generic [ref=f2e32]: 
+          - text: Koncert Musik Klasik 2026
+        - paragraph [ref=f2e33]:
+          - generic [ref=f2e34]: 
+          - text: Customer Demo
+        - generic [ref=f2e35]: Used
+        - link "Unduh PDF" [ref=f2e36] [cursor=pointer]:
+          - /url: /customer/tickets/TKT20261203A/pdf
+      - generic [ref=f2e39]:
+        - img "QR TKT20261203B" [ref=f2e41]
+        - heading "VIP" [level=5] [ref=f2e42]
+        - paragraph [ref=f2e43]:
+          - generic [ref=f2e44]: 
+          - text: TKT20261203B |
+          - generic [ref=f2e45]: 
+          - text: Koncert Musik Klasik 2026
+        - paragraph [ref=f2e46]:
+          - generic [ref=f2e47]: 
+          - text: Customer Demo
+        - generic [ref=f2e48]: Used
+        - link "Unduh PDF" [ref=f2e49] [cursor=pointer]:
+          - /url: /customer/tickets/TKT20261203B/pdf
+      - generic [ref=f2e52]:
+        - img "QR TKT-DEMO-SEM-001" [ref=f2e54]
+        - heading "VIP" [level=5] [ref=f2e55]
+        - paragraph [ref=f2e56]:
+          - generic [ref=f2e57]: 
+          - text: TKT-DEMO-SEM-001 |
+          - generic [ref=f2e58]: 
+          - text: Seminar Teknologi 2026
+        - paragraph [ref=f2e59]:
+          - generic [ref=f2e60]: 
+          - text: Customer Demo
+        - generic [ref=f2e61]: Valid
+        - link "Unduh PDF" [ref=f2e62] [cursor=pointer]:
+          - /url: /customer/tickets/TKT-DEMO-SEM-001/pdf
+      - generic [ref=f2e65]:
+        - img "QR TKT-DEMO-SEM-002" [ref=f2e67]
+        - heading "VIP" [level=5] [ref=f2e68]
+        - paragraph [ref=f2e69]:
+          - generic [ref=f2e70]: 
+          - text: TKT-DEMO-SEM-002 |
+          - generic [ref=f2e71]: 
+          - text: Seminar Teknologi 2026
+        - paragraph [ref=f2e72]:
+          - generic [ref=f2e73]: 
+          - text: Customer Demo
+        - generic [ref=f2e74]: Used
+        - link "Unduh PDF" [ref=f2e75] [cursor=pointer]:
+          - /url: /customer/tickets/TKT-DEMO-SEM-002/pdf
+  - contentinfo [ref=f2e76]:
+    - generic [ref=f2e77]:
+      - text: © 2026
+      - strong [ref=f2e78]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

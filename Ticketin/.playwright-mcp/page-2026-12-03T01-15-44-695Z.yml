@@ -1,0 +1,81 @@
+- generic [active] [ref=f3e1]:
+  - navigation [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "TIKETIN" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+      - button [ref=f3e5] [cursor=pointer]
+      - text:    
+  - main [ref=f3e7]:
+    - generic [ref=f3e8]:
+      - heading "Data Acara" [level=2] [ref=f3e9]
+      - link " Tambah Acara" [ref=f3e10] [cursor=pointer]:
+        - /url: /admin/events/create
+        - generic [ref=f3e11]: 
+        - text: Tambah Acara
+    - table [ref=f3e13]:
+      - rowgroup [ref=f3e14]:
+        - row [ref=f3e15]:
+          - columnheader "Poster" [ref=f3e16]
+          - columnheader "Nama Acara" [ref=f3e17]
+          - columnheader "Tanggal" [ref=f3e18]
+          - columnheader "Lokasi" [ref=f3e19]
+          - columnheader "Status" [ref=f3e20]
+          - columnheader "Aksi" [ref=f3e21]
+      - rowgroup [ref=f3e22]:
+        - row [ref=f3e23]:
+          - cell [ref=f3e24]
+          - cell [ref=f3e26]:
+            - strong [ref=f3e27]: Koncert Musik Klasik 2026
+          - cell "2027-02-15" [ref=f3e28]
+          - cell "Gedung Kesenian Jakarta" [ref=f3e29]
+          - cell "published" [ref=f3e30]
+          - cell [ref=f3e32]:
+            - link "Tiket" [ref=f3e33] [cursor=pointer]:
+              - /url: /admin/events/2/tickets
+            - link "Edit" [ref=f3e34] [cursor=pointer]:
+              - /url: /admin/events/2/edit
+            - button "Hapus" [ref=f3e36] [cursor=pointer]
+        - row [ref=f3e37]:
+          - cell [ref=f3e38]
+          - cell [ref=f3e40]:
+            - strong [ref=f3e41]: Seminar Teknologi 2026
+          - cell "2027-01-20" [ref=f3e42]
+          - cell "Gedung Innovation Center" [ref=f3e43]
+          - cell "published" [ref=f3e44]
+          - cell [ref=f3e46]:
+            - link "Tiket" [ref=f3e47] [cursor=pointer]:
+              - /url: /admin/events/3/tickets
+            - link "Edit" [ref=f3e48] [cursor=pointer]:
+              - /url: /admin/events/3/edit
+            - button "Hapus" [ref=f3e50] [cursor=pointer]
+        - row [ref=f3e51]:
+          - cell [ref=f3e52]
+          - cell [ref=f3e54]:
+            - strong [ref=f3e55]: Workshop UI/UX Design
+          - cell "2027-02-05" [ref=f3e56]
+          - cell "Creative Hub Bandung" [ref=f3e57]
+          - cell "published" [ref=f3e58]
+          - cell [ref=f3e60]:
+            - link "Tiket" [ref=f3e61] [cursor=pointer]:
+              - /url: /admin/events/4/tickets
+            - link "Edit" [ref=f3e62] [cursor=pointer]:
+              - /url: /admin/events/4/edit
+            - button "Hapus" [ref=f3e64] [cursor=pointer]
+        - row [ref=f3e65]:
+          - cell [ref=f3e66]
+          - cell [ref=f3e68]:
+            - strong [ref=f3e69]: Festival Musik Nusantara
+          - cell "2027-03-10" [ref=f3e70]
+          - cell "Lapangan Merdeka" [ref=f3e71]
+          - cell "published" [ref=f3e72]
+          - cell [ref=f3e74]:
+            - link "Tiket" [ref=f3e75] [cursor=pointer]:
+              - /url: /admin/events/5/tickets
+            - link "Edit" [ref=f3e76] [cursor=pointer]:
+              - /url: /admin/events/5/edit
+            - button "Hapus" [ref=f3e78] [cursor=pointer]
+  - contentinfo [ref=f3e79]:
+    - generic [ref=f3e80]:
+      - text: © 2026
+      - strong [ref=f3e81]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

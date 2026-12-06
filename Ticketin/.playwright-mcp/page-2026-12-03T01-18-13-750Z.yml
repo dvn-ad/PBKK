@@ -1,0 +1,74 @@
+- generic [active] [ref=f3e1]:
+  - navigation [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "TIKETIN" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f3e5]:
+        - list [ref=f3e6]:
+          - listitem [ref=f3e7]:
+            - link " Beranda" [ref=f3e8] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f3e9]: 
+              - text: Beranda
+          - listitem [ref=f3e10]:
+            - link " Acara" [ref=f3e11] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=f3e12]: 
+              - text: Acara
+        - list [ref=f3e13]:
+          - listitem [ref=f3e14]:
+            - link " Tiket Saya" [ref=f3e15] [cursor=pointer]:
+              - /url: /customer/dashboard
+              - generic [ref=f3e16]: 
+              - text: Tiket Saya
+          - listitem [ref=f3e17]:
+            - button " Logout" [ref=f3e19] [cursor=pointer]:
+              - generic [ref=f3e20]: 
+              - text: Logout
+  - main [ref=f3e21]:
+    - heading "Riwayat Pemesanan" [level=2] [ref=f3e22]
+    - table [ref=f3e24]:
+      - rowgroup [ref=f3e25]:
+        - row [ref=f3e26]:
+          - columnheader "Kode Booking" [ref=f3e27]
+          - columnheader "Acara" [ref=f3e28]
+          - columnheader "Tanggal" [ref=f3e29]
+          - columnheader "Total" [ref=f3e30]
+          - columnheader "Status" [ref=f3e31]
+          - columnheader "Aksi" [ref=f3e32]
+      - rowgroup [ref=f3e33]:
+        - row [ref=f3e34]:
+          - cell [ref=f3e35]:
+            - strong [ref=f3e36]: TKIN20261203TEST
+          - cell "-" [ref=f3e37]
+          - cell "2026-12-03 07:51:41" [ref=f3e38]
+          - cell "Rp505.000" [ref=f3e39]
+          - cell "Paid" [ref=f3e40]
+          - cell [ref=f3e42]:
+            - link "Detail" [ref=f3e43] [cursor=pointer]:
+              - /url: /customer/bookings/TKIN20261203TEST
+        - row [ref=f3e44]:
+          - cell [ref=f3e45]:
+            - strong [ref=f3e46]: TKIN-DEMO-PENDING
+          - cell "-" [ref=f3e47]
+          - cell "2026-12-03 01:10:41" [ref=f3e48]
+          - cell "Rp205.000" [ref=f3e49]
+          - cell "Pending" [ref=f3e50]
+          - cell [ref=f3e52]:
+            - link "Detail" [ref=f3e53] [cursor=pointer]:
+              - /url: /customer/bookings/TKIN-DEMO-PENDING
+        - row [ref=f3e54]:
+          - cell [ref=f3e55]:
+            - strong [ref=f3e56]: TKIN-DEMO-PAID
+          - cell "-" [ref=f3e57]
+          - cell "2026-12-01 10:00:00" [ref=f3e58]
+          - cell "Rp605.000" [ref=f3e59]
+          - cell "Paid" [ref=f3e60]
+          - cell [ref=f3e62]:
+            - link "Detail" [ref=f3e63] [cursor=pointer]:
+              - /url: /customer/bookings/TKIN-DEMO-PAID
+  - contentinfo [ref=f3e64]:
+    - generic [ref=f3e65]:
+      - text: © 2026
+      - strong [ref=f3e66]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

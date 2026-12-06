@@ -1,0 +1,38 @@
+- generic [active] [ref=f1e1]:
+  - navigation [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "TIKETIN" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+      - button [ref=f1e5] [cursor=pointer]
+      - text:    
+  - main [ref=f1e7]:
+    - heading "Dashboard Petugas" [level=2] [ref=f1e8]
+    - generic [ref=f1e9]:
+      - generic [ref=f1e11]:
+        - generic [ref=f1e12]: "2"
+        - generic [ref=f1e13]: Total Check-in Hari Ini
+      - generic [ref=f1e15]:
+        - generic [ref=f1e16]: "1"
+        - generic [ref=f1e17]: Tiket Valid
+      - generic [ref=f1e19]:
+        - generic [ref=f1e20]: "3"
+        - generic [ref=f1e21]: Telah Check-in
+    - generic [ref=f1e23]:
+      - heading "Validasi Tiket" [level=5] [ref=f1e24]
+      - paragraph [ref=f1e25]:
+        - text: Gunakan menu
+        - strong [ref=f1e26]: Scan QR
+        - text: di sebelah kiri untuk memindai dan memvalidasi tiket peserta.
+      - link " Buka Scanner QR" [ref=f1e27] [cursor=pointer]:
+        - /url: /officer/scan
+        - generic [ref=f1e28]: 
+        - text: Buka Scanner QR
+      - link " Riwayat Check-in" [ref=f1e29] [cursor=pointer]:
+        - /url: /officer/history
+        - generic [ref=f1e30]: 
+        - text: Riwayat Check-in
+  - contentinfo [ref=f1e31]:
+    - generic [ref=f1e32]:
+      - text: © 2026
+      - strong [ref=f1e33]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

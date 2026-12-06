@@ -1,0 +1,30 @@
+- generic [active] [ref=f2e1]:
+  - navigation [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - link "TIKETIN" [ref=f2e4] [cursor=pointer]:
+        - /url: /
+      - button [ref=f2e5] [cursor=pointer]
+      - text:    
+  - main [ref=f2e7]:
+    - generic [ref=f2e8]:
+      - heading "Validasi Tiket" [level=2] [ref=f2e9]
+      - link " Riwayat Check-in" [ref=f2e10] [cursor=pointer]:
+        - /url: /officer/history
+        - generic [ref=f2e11]: 
+        - text: Riwayat Check-in
+    - generic [ref=f2e13]:
+      - heading "Pindai QR Code Tiket" [level=5] [ref=f2e14]
+      - paragraph [ref=f2e15]: Arahkan kamera pada QR code e-tiket peserta. Jika kamera tidak tersedia, masukkan token secara manual.
+      - generic [ref=f2e17]: Menyiapkan kamera...
+      - generic [ref=f2e18]:
+        - generic [ref=f2e19]: "Atau masukkan QR token secara manual:"
+        - textbox "Masukkan token QR..." [ref=f2e20]
+      - button "Validasi" [ref=f2e21] [cursor=pointer]
+      - generic [ref=f2e26]:
+        - strong [ref=f2e27]: ✅ Check-in berhasil.
+        - text: "Tiket: TKT-DEMO-SEM-001Peserta: Customer Demo"
+  - contentinfo [ref=f2e22]:
+    - generic [ref=f2e23]:
+      - text: © 2026
+      - strong [ref=f2e24]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

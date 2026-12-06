@@ -1,0 +1,129 @@
+- generic [active] [ref=f1e1]:
+  - navigation [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - link "TIKETIN" [ref=f1e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f1e5]:
+        - list [ref=f1e6]:
+          - listitem [ref=f1e7]:
+            - link " Beranda" [ref=f1e8] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f1e9]: 
+              - text: Beranda
+          - listitem [ref=f1e10]:
+            - link " Acara" [ref=f1e11] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=f1e12]: 
+              - text: Acara
+        - list [ref=f1e13]:
+          - listitem [ref=f1e14]:
+            - link " Organizer" [ref=f1e15] [cursor=pointer]:
+              - /url: /organizer/dashboard
+              - generic [ref=f1e16]: 
+              - text: Organizer
+          - listitem [ref=f1e17]:
+            - button " Logout" [ref=f1e19] [cursor=pointer]:
+              - generic [ref=f1e20]: 
+              - text: Logout
+  - main [ref=f1e21]:
+    - generic [ref=f1e22]:
+      - generic [ref=f1e23]:
+        - heading "Dashboard Organizer" [level=2] [ref=f1e24]
+        - paragraph [ref=f1e25]: Ringkasan acara yang menjadi tanggung jawab Anda.
+      - link " Buat Acara" [ref=f1e26] [cursor=pointer]:
+        - /url: /admin/events/create
+        - generic [ref=f1e27]: 
+        - text: Buat Acara
+    - generic [ref=f1e28]:
+      - generic [ref=f1e30]:
+        - generic [ref=f1e31]: "3"
+        - generic [ref=f1e32]: Total Acara
+      - generic [ref=f1e34]:
+        - generic [ref=f1e35]: "820"
+        - generic [ref=f1e36]: Total Kuota Tiket
+      - generic [ref=f1e38]:
+        - generic [ref=f1e39]: "2"
+        - generic [ref=f1e40]: Tiket Terjual
+      - generic [ref=f1e42]:
+        - generic [ref=f1e43]: "817"
+        - generic [ref=f1e44]: Tiket Tersedia
+      - generic [ref=f1e46]:
+        - generic [ref=f1e47]: Rp605.000
+        - generic [ref=f1e48]: Pendapatan
+      - generic [ref=f1e50]:
+        - generic [ref=f1e51]: "2"
+        - generic [ref=f1e52]: Peserta
+    - generic [ref=f1e54]:
+      - heading "Acara yang Dikelola" [level=5] [ref=f1e55]
+      - table [ref=f1e57]:
+        - rowgroup [ref=f1e58]:
+          - row [ref=f1e59]:
+            - columnheader "Acara" [ref=f1e60]
+            - columnheader "Kategori" [ref=f1e61]
+            - columnheader "Tanggal" [ref=f1e62]
+            - columnheader "Kuota" [ref=f1e63]
+            - columnheader "Terjual" [ref=f1e64]
+            - columnheader "Tersedia" [ref=f1e65]
+            - columnheader "Pendapatan" [ref=f1e66]
+            - columnheader "Status" [ref=f1e67]
+            - columnheader "Aksi" [ref=f1e68]
+        - rowgroup [ref=f1e69]:
+          - row [ref=f1e70]:
+            - cell "Festival Musik Nusantara  Lapangan Merdeka" [ref=f1e71]:
+              - strong [ref=f1e72]: Festival Musik Nusantara
+              - generic [ref=f1e73]:
+                - generic [ref=f1e74]: 
+                - text: Lapangan Merdeka
+            - cell "Festival" [ref=f1e75]
+            - cell "2027-03-10" [ref=f1e76]
+            - cell "600" [ref=f1e77]
+            - cell "0" [ref=f1e78]
+            - cell "600" [ref=f1e79]
+            - cell "Rp0" [ref=f1e80]
+            - cell "Published" [ref=f1e81]
+            - cell [ref=f1e83]:
+              - link "Kelola Tiket" [ref=f1e84] [cursor=pointer]:
+                - /url: /admin/events/5/tickets
+              - link "Edit" [ref=f1e85] [cursor=pointer]:
+                - /url: /admin/events/5/edit
+          - row [ref=f1e86]:
+            - cell "Workshop UI/UX Design  Creative Hub Bandung" [ref=f1e87]:
+              - strong [ref=f1e88]: Workshop UI/UX Design
+              - generic [ref=f1e89]:
+                - generic [ref=f1e90]: 
+                - text: Creative Hub Bandung
+            - cell "Workshop" [ref=f1e91]
+            - cell "2027-02-05" [ref=f1e92]
+            - cell "40" [ref=f1e93]
+            - cell "0" [ref=f1e94]
+            - cell "39" [ref=f1e95]
+            - cell "Rp0" [ref=f1e96]
+            - cell "Published" [ref=f1e97]
+            - cell [ref=f1e99]:
+              - link "Kelola Tiket" [ref=f1e100] [cursor=pointer]:
+                - /url: /admin/events/4/tickets
+              - link "Edit" [ref=f1e101] [cursor=pointer]:
+                - /url: /admin/events/4/edit
+          - row [ref=f1e102]:
+            - cell "Seminar Teknologi 2026  Gedung Innovation Center" [ref=f1e103]:
+              - strong [ref=f1e104]: Seminar Teknologi 2026
+              - generic [ref=f1e105]:
+                - generic [ref=f1e106]: 
+                - text: Gedung Innovation Center
+            - cell "Seminar" [ref=f1e107]
+            - cell "2027-01-20" [ref=f1e108]
+            - cell "180" [ref=f1e109]
+            - cell "2" [ref=f1e110]
+            - cell "178" [ref=f1e111]
+            - cell "Rp605.000" [ref=f1e112]
+            - cell "Published" [ref=f1e113]
+            - cell [ref=f1e115]:
+              - link "Kelola Tiket" [ref=f1e116] [cursor=pointer]:
+                - /url: /admin/events/3/tickets
+              - link "Edit" [ref=f1e117] [cursor=pointer]:
+                - /url: /admin/events/3/edit
+  - contentinfo [ref=f1e118]:
+    - generic [ref=f1e119]:
+      - text: © 2026
+      - strong [ref=f1e120]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

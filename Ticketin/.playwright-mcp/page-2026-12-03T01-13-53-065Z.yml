@@ -1,0 +1,50 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link "TIKETIN" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e5]:
+        - list [ref=e6]:
+          - listitem [ref=e7]:
+            - link " Beranda" [ref=e8] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e9]: 
+              - text: Beranda
+          - listitem [ref=e10]:
+            - link " Acara" [ref=e11] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=e12]: 
+              - text: Acara
+        - list [ref=e13]:
+          - listitem [ref=e14]:
+            - link " Masuk" [ref=e15] [cursor=pointer]:
+              - /url: /login
+              - generic [ref=e16]: 
+              - text: Masuk
+          - listitem [ref=e17]:
+            - link " Daftar" [ref=e18] [cursor=pointer]:
+              - /url: /register
+              - generic [ref=e19]: 
+              - text: Daftar
+  - main [ref=e20]:
+    - generic [ref=e24]:
+      - generic [ref=e25]:
+        - heading "Masuk" [level=3] [ref=e26]
+        - paragraph [ref=e27]: Selamat datang kembali ke TIKETIN
+      - generic [ref=e28]:
+        - generic [ref=e29]:
+          - generic [ref=e30]: Email
+          - textbox "email@contoh.com" [ref=e31]
+        - generic [ref=e32]:
+          - generic [ref=e33]: Password
+          - textbox "••••••••" [ref=e34]
+        - button "Masuk" [ref=e35] [cursor=pointer]
+      - paragraph [ref=e37]:
+        - text: Belum punya akun?
+        - link "Daftar di sini" [ref=e38] [cursor=pointer]:
+          - /url: /register
+  - contentinfo [ref=e39]:
+    - generic [ref=e40]:
+      - text: © 2026
+      - strong [ref=e41]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

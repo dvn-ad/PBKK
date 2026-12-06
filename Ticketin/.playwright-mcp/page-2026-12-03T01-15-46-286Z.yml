@@ -1,0 +1,69 @@
+- generic [active] [ref=f8e1]:
+  - navigation [ref=f8e2]:
+    - generic [ref=f8e3]:
+      - link "TIKETIN" [ref=f8e4] [cursor=pointer]:
+        - /url: /
+      - button [ref=f8e5] [cursor=pointer]
+      - text:    
+  - main [ref=f8e7]:
+    - heading "Daftar Peserta" [level=2] [ref=f8e8]
+    - generic [ref=f8e9]:
+      - generic [ref=f8e10]:
+        - generic [ref=f8e11]: Acara
+        - combobox [ref=f8e12]:
+          - option "Semua Acara" [selected]
+          - option "Festival Musik Nusantara"
+          - option "Koncert Musik Klasik 2026"
+          - option "Workshop UI/UX Design"
+          - option "Seminar Teknologi 2026"
+      - generic [ref=f8e13]:
+        - generic [ref=f8e14]: Dari Tanggal
+        - textbox [ref=f8e15]: 2026-12-01
+      - generic [ref=f8e16]:
+        - generic [ref=f8e17]: Sampai Tanggal
+        - textbox [ref=f8e18]: 2026-12-31
+      - button "Tampilkan" [ref=f8e20] [cursor=pointer]
+    - table [ref=f8e22]:
+      - rowgroup [ref=f8e23]:
+        - row [ref=f8e24]:
+          - columnheader "Kode Tiket" [ref=f8e25]
+          - columnheader "Peserta" [ref=f8e26]
+          - columnheader "Email" [ref=f8e27]
+          - columnheader "Acara" [ref=f8e28]
+          - columnheader "Status" [ref=f8e29]
+      - rowgroup [ref=f8e30]:
+        - row [ref=f8e31]:
+          - cell [ref=f8e32]:
+            - strong [ref=f8e33]: TKT20261203A
+          - cell "Customer Demo" [ref=f8e34]
+          - cell "customer@tiketin.local" [ref=f8e35]
+          - cell "Koncert Musik Klasik 2026" [ref=f8e36]
+          - cell "Used" [ref=f8e37]
+        - row [ref=f8e39]:
+          - cell [ref=f8e40]:
+            - strong [ref=f8e41]: TKT20261203B
+          - cell "Customer Demo" [ref=f8e42]
+          - cell "customer@tiketin.local" [ref=f8e43]
+          - cell "Koncert Musik Klasik 2026" [ref=f8e44]
+          - cell "Used" [ref=f8e45]
+        - row [ref=f8e47]:
+          - cell [ref=f8e48]:
+            - strong [ref=f8e49]: TKT-DEMO-SEM-001
+          - cell "Customer Demo" [ref=f8e50]
+          - cell "customer@tiketin.local" [ref=f8e51]
+          - cell "Seminar Teknologi 2026" [ref=f8e52]
+          - cell "Valid" [ref=f8e53]
+        - row [ref=f8e55]:
+          - cell [ref=f8e56]:
+            - strong [ref=f8e57]: TKT-DEMO-SEM-002
+          - cell "Customer Demo" [ref=f8e58]
+          - cell "customer@tiketin.local" [ref=f8e59]
+          - cell "Seminar Teknologi 2026" [ref=f8e60]
+          - cell "Used" [ref=f8e61]
+    - link "Kembali" [ref=f8e63] [cursor=pointer]:
+      - /url: /admin/reports
+  - contentinfo [ref=f8e64]:
+    - generic [ref=f8e65]:
+      - text: © 2026
+      - strong [ref=f8e66]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

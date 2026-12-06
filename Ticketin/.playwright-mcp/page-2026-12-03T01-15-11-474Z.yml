@@ -1,0 +1,98 @@
+- generic [active] [ref=f3e1]:
+  - navigation [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "TIKETIN" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f3e5]:
+        - list [ref=f3e6]:
+          - listitem [ref=f3e7]:
+            - link " Beranda" [ref=f3e8] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f3e9]: 
+              - text: Beranda
+          - listitem [ref=f3e10]:
+            - link " Acara" [ref=f3e11] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=f3e12]: 
+              - text: Acara
+        - list [ref=f3e13]:
+          - listitem [ref=f3e14]:
+            - link " Masuk" [ref=f3e15] [cursor=pointer]:
+              - /url: /login
+              - generic [ref=f3e16]: 
+              - text: Masuk
+          - listitem [ref=f3e17]:
+            - link " Daftar" [ref=f3e18] [cursor=pointer]:
+              - /url: /register
+              - generic [ref=f3e19]: 
+              - text: Daftar
+  - main [ref=f3e20]:
+    - generic [ref=f3e24]:
+      - heading "TIKETIN" [level=1] [ref=f3e25]
+      - paragraph [ref=f3e26]: Platform pemesanan tiket online untuk seminar, konser, workshop, festival, dan kegiatan komunitas.
+      - link "Lihat Semua Acara" [ref=f3e27] [cursor=pointer]:
+        - /url: /events
+    - generic [ref=f3e29]:
+      - heading "Acara Populer" [level=3] [ref=f3e30]
+      - generic [ref=f3e31]:
+        - generic [ref=f3e33]:
+          - img "Seminar Teknologi 2026" [ref=f3e34]
+          - generic [ref=f3e35]:
+            - heading "Seminar Teknologi 2026" [level=5] [ref=f3e36]
+            - paragraph [ref=f3e37]:
+              - generic [ref=f3e38]: 
+              - text: 2027-01-20 |
+              - generic [ref=f3e39]: 
+              - text: Gedung Innovation Center
+            - generic [ref=f3e40]:
+              - generic [ref=f3e41]: Early Bird Rp75.000
+              - generic [ref=f3e42]: Regular Rp150.000
+              - generic [ref=f3e43]: VIP Rp300.000
+            - link "Lihat Detail" [ref=f3e44] [cursor=pointer]:
+              - /url: /events/seminar-teknologi-2026
+        - generic [ref=f3e46]:
+          - img "Workshop UI/UX Design" [ref=f3e47]
+          - generic [ref=f3e48]:
+            - heading "Workshop UI/UX Design" [level=5] [ref=f3e49]
+            - paragraph [ref=f3e50]:
+              - generic [ref=f3e51]: 
+              - text: 2027-02-05 |
+              - generic [ref=f3e52]: 
+              - text: Creative Hub Bandung
+            - generic [ref=f3e53]: Regular Rp200.000
+            - link "Lihat Detail" [ref=f3e55] [cursor=pointer]:
+              - /url: /events/workshop-ui-ux-2026
+        - generic [ref=f3e57]:
+          - img "Koncert Musik Klasik 2026" [ref=f3e58]
+          - generic [ref=f3e59]:
+            - heading "Koncert Musik Klasik 2026" [level=5] [ref=f3e60]
+            - paragraph [ref=f3e61]:
+              - generic [ref=f3e62]: 
+              - text: 2027-02-15 |
+              - generic [ref=f3e63]: 
+              - text: Gedung Kesenian Jakarta
+            - generic [ref=f3e64]:
+              - generic [ref=f3e65]: Early Bird Rp100.000
+              - generic [ref=f3e66]: Regular Rp150.000
+              - generic [ref=f3e67]: VIP Rp250.000
+            - link "Lihat Detail" [ref=f3e68] [cursor=pointer]:
+              - /url: /events/koncert-musik-klasik-2026
+        - generic [ref=f3e70]:
+          - img "Festival Musik Nusantara" [ref=f3e71]
+          - generic [ref=f3e72]:
+            - heading "Festival Musik Nusantara" [level=5] [ref=f3e73]
+            - paragraph [ref=f3e74]:
+              - generic [ref=f3e75]: 
+              - text: 2027-03-10 |
+              - generic [ref=f3e76]: 
+              - text: Lapangan Merdeka
+            - generic [ref=f3e77]:
+              - generic [ref=f3e78]: Regular Rp175.000
+              - generic [ref=f3e79]: VIP Rp450.000
+            - link "Lihat Detail" [ref=f3e80] [cursor=pointer]:
+              - /url: /events/festival-musik-nusantara-2026
+  - contentinfo [ref=f3e81]:
+    - generic [ref=f3e82]:
+      - text: © 2026
+      - strong [ref=f3e83]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

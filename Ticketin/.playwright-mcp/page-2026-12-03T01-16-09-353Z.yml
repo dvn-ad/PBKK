@@ -1,0 +1,49 @@
+- generic [active] [ref=f3e1]:
+  - navigation [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - link "TIKETIN" [ref=f3e4] [cursor=pointer]:
+        - /url: /
+      - button [ref=f3e5] [cursor=pointer]
+      - text:    
+  - main [ref=f3e7]:
+    - heading "Riwayat Check-in" [level=2] [ref=f3e9]
+    - table [ref=f3e11]:
+      - rowgroup [ref=f3e12]:
+        - row [ref=f3e13]:
+          - columnheader "Waktu" [ref=f3e14]
+          - columnheader "Kode Tiket" [ref=f3e15]
+          - columnheader "Peserta" [ref=f3e16]
+          - columnheader "Acara" [ref=f3e17]
+          - columnheader "Petugas" [ref=f3e18]
+      - rowgroup [ref=f3e19]:
+        - row [ref=f3e20]:
+          - cell "2026-12-03 01:16:06" [ref=f3e21]
+          - cell "TKT-DEMO-SEM-001" [ref=f3e22]
+          - cell "Customer Demo" [ref=f3e23]
+          - cell "Seminar Teknologi 2026" [ref=f3e24]
+          - cell "Ticket Officer" [ref=f3e25]
+        - row [ref=f3e26]:
+          - cell "2026-12-03 00:55:58" [ref=f3e27]
+          - cell "TKT20261203B" [ref=f3e28]
+          - cell "Customer Demo" [ref=f3e29]
+          - cell "Koncert Musik Klasik 2026" [ref=f3e30]
+          - cell "Ticket Officer" [ref=f3e31]
+        - row [ref=f3e32]:
+          - cell "2026-12-03 00:55:32" [ref=f3e33]
+          - cell "TKT20261203A" [ref=f3e34]
+          - cell "Customer Demo" [ref=f3e35]
+          - cell "Koncert Musik Klasik 2026" [ref=f3e36]
+          - cell "Ticket Officer" [ref=f3e37]
+        - row [ref=f3e38]:
+          - cell "2026-12-02 10:15:00" [ref=f3e39]
+          - cell "TKT-DEMO-SEM-002" [ref=f3e40]
+          - cell "Customer Demo" [ref=f3e41]
+          - cell "Seminar Teknologi 2026" [ref=f3e42]
+          - cell "Ticket Officer" [ref=f3e43]
+    - link "Kembali" [ref=f3e44] [cursor=pointer]:
+      - /url: /officer/dashboard
+  - contentinfo [ref=f3e45]:
+    - generic [ref=f3e46]:
+      - text: © 2026
+      - strong [ref=f3e47]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

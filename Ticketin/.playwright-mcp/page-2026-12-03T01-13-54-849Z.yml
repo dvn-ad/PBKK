@@ -1,0 +1,47 @@
+- generic [active] [ref=f2e1]:
+  - navigation [ref=f2e2]:
+    - generic [ref=f2e3]:
+      - link "TIKETIN" [ref=f2e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f2e5]:
+        - list [ref=f2e6]:
+          - listitem [ref=f2e7]:
+            - link " Beranda" [ref=f2e8] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f2e9]: 
+              - text: Beranda
+          - listitem [ref=f2e10]:
+            - link " Acara" [ref=f2e11] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=f2e12]: 
+              - text: Acara
+        - list [ref=f2e13]:
+          - listitem [ref=f2e14]:
+            - link " Petugas" [ref=f2e15] [cursor=pointer]:
+              - /url: /officer/dashboard
+              - generic [ref=f2e16]: 
+              - text: Petugas
+          - listitem [ref=f2e17]:
+            - button " Logout" [ref=f2e19] [cursor=pointer]:
+              - generic [ref=f2e20]: 
+              - text: Logout
+  - main [ref=f2e21]:
+    - generic [ref=f2e22]:
+      - heading "Validasi Tiket" [level=2] [ref=f2e23]
+      - link " Riwayat Check-in" [ref=f2e24] [cursor=pointer]:
+        - /url: /officer/history
+        - generic [ref=f2e25]: 
+        - text: Riwayat Check-in
+    - generic [ref=f2e27]:
+      - heading "Pindai QR Code Tiket" [level=5] [ref=f2e28]
+      - paragraph [ref=f2e29]: Arahkan kamera pada QR code e-tiket peserta. Jika kamera tidak tersedia, masukkan token secara manual.
+      - generic [ref=f2e31]: Menyiapkan kamera...
+      - generic [ref=f2e32]:
+        - generic [ref=f2e33]: "Atau masukkan QR token secara manual:"
+        - textbox "Masukkan token QR..." [ref=f2e34]
+      - button "Validasi" [ref=f2e35] [cursor=pointer]
+  - contentinfo [ref=f2e36]:
+    - generic [ref=f2e37]:
+      - text: © 2026
+      - strong [ref=f2e38]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

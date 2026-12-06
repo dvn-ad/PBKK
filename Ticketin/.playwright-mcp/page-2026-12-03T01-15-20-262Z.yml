@@ -1,0 +1,65 @@
+- generic [active] [ref=f11e1]:
+  - navigation [ref=f11e2]:
+    - generic [ref=f11e3]:
+      - link "TIKETIN" [ref=f11e4] [cursor=pointer]:
+        - /url: /
+      - generic [ref=f11e5]:
+        - list [ref=f11e6]:
+          - listitem [ref=f11e7]:
+            - link " Beranda" [ref=f11e8] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f11e9]: 
+              - text: Beranda
+          - listitem [ref=f11e10]:
+            - link " Acara" [ref=f11e11] [cursor=pointer]:
+              - /url: /events
+              - generic [ref=f11e12]: 
+              - text: Acara
+        - list [ref=f11e13]:
+          - listitem [ref=f11e14]:
+            - link " Admin" [ref=f11e15] [cursor=pointer]:
+              - /url: /admin/dashboard
+              - generic [ref=f11e16]: 
+              - text: Admin
+          - listitem [ref=f11e17]:
+            - button " Logout" [ref=f11e19] [cursor=pointer]:
+              - generic [ref=f11e20]: 
+              - text: Logout
+  - main [ref=f11e21]:
+    - generic [ref=f11e25]:
+      - generic [ref=f11e26]:
+        - heading "Pesan Tiket" [level=3] [ref=f11e27]
+        - paragraph [ref=f11e28]: Seminar Teknologi 2026
+      - generic [ref=f11e29]:
+        - generic [ref=f11e30]:
+          - generic [ref=f11e31]: Kategori Tiket
+          - combobox [ref=f11e32]:
+            - option "Early Bird - Rp75.000" [selected]
+            - option "Regular - Rp150.000"
+            - option "VIP - Rp300.000"
+          - generic [ref=f11e33]: "Sisa stok: 50"
+        - generic [ref=f11e34]:
+          - generic [ref=f11e35]: Jumlah Tiket
+          - spinbutton [ref=f11e36]: "1"
+        - generic [ref=f11e37]:
+          - generic [ref=f11e38]: Nama Peserta
+          - textbox "Nama lengkap peserta" [ref=f11e39]: Super Admin
+        - generic [ref=f11e40]:
+          - generic [ref=f11e41]: Email Peserta
+          - textbox "email@contoh.com" [ref=f11e42]: admin@tiketin.local
+        - generic [ref=f11e44]:
+          - generic [ref=f11e45]:
+            - generic [ref=f11e46]: Subtotal
+            - generic [ref=f11e47]: Rp75.000
+          - generic [ref=f11e48]:
+            - generic [ref=f11e49]: Biaya Admin
+            - generic [ref=f11e50]: Rp5.000
+          - generic [ref=f11e51]:
+            - generic [ref=f11e52]: Total Pembayaran
+            - generic [ref=f11e53]: Rp80.000
+        - button "Lanjutkan ke Pembayaran" [ref=f11e54] [cursor=pointer]
+  - contentinfo [ref=f11e55]:
+    - generic [ref=f11e56]:
+      - text: © 2026
+      - strong [ref=f11e57]: TIKETIN
+      - text: "- Online Ticket Booking & Management System. Built with CodeIgniter 4."

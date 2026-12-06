@@ -1,0 +1,1920 @@
+CRITICAL - 2026-12-06 11:35:35 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(163): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
+CRITICAL - 2026-12-06 11:35:35 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/I18n/TimeTrait.php:75
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/I18n/TimeTrait.php(116): CodeIgniter\I18n\Time->__construct()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/HTTP/ResponseTrait.php(394): CodeIgniter\I18n\Time::now()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/HTTP/ResponseTrait.php(372): CodeIgniter\HTTP\Response->sendHeaders()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(92): CodeIgniter\HTTP\Response->send()
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#5 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#6 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(163): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/spark(87): CodeIgniter\Boot::bootSpark()
+#3 {main}
+[Method: GET, Route: /]
+in SYSTEMPATH/I18n/TimeTrait.php on line 75.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:35:38 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(163): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
+CRITICAL - 2026-12-06 11:35:38 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/I18n/TimeTrait.php:75
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/I18n/TimeTrait.php(116): CodeIgniter\I18n\Time->__construct()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/HTTP/ResponseTrait.php(394): CodeIgniter\I18n\Time::now()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/HTTP/ResponseTrait.php(372): CodeIgniter\HTTP\Response->sendHeaders()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(92): CodeIgniter\HTTP\Response->send()
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#5 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#6 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(163): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/spark(87): CodeIgniter\Boot::bootSpark()
+#3 {main}
+[Method: GET, Route: /]
+in SYSTEMPATH/I18n/TimeTrait.php on line 75.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:39:20 --> CodeIgniter\Exceptions\CriticalError: The required PHP extension "sqlite3" is not loaded. Install and enable it to use "SQLite3" driver.
+[Method: CLI, Route: migrate]
+in SYSTEMPATH/Database/Database.php on line 186.
+ 1 SYSTEMPATH/Database/Database.php(61): CodeIgniter\Database\Database->checkDbExtension()
+ 2 SYSTEMPATH/Database/Config.php(77): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Common.php(404): CodeIgniter\Database\Config::connect()
+ 4 SYSTEMPATH/Database/MigrationRunner.php(156): db_connect()
+ 5 SYSTEMPATH/Config/Services.php(421): CodeIgniter\Database\MigrationRunner->__construct()
+ 6 SYSTEMPATH/Config/BaseService.php(325): CodeIgniter\Config\Services::migrations()
+ 7 SYSTEMPATH/Config/BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic()
+ 8 SYSTEMPATH/Config/Services.php(416): CodeIgniter\Config\BaseService::getSharedInstance()
+ 9 SYSTEMPATH/Config/BaseService.php(334): CodeIgniter\Config\Services::migrations()
+10 SYSTEMPATH/Config/BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic()
+11 SYSTEMPATH/Common.php(1095): CodeIgniter\Config\BaseService::get()
+12 SYSTEMPATH/Commands/Database/Migrate.php(73): service()
+13 SYSTEMPATH/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+14 SYSTEMPATH/CLI/Console.php(45): CodeIgniter\CLI\Commands->run()
+15 SYSTEMPATH/Boot.php(444): CodeIgniter\CLI\Console->run()
+16 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand()
+17 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
+CRITICAL - 2026-12-06 11:40:11 --> CodeIgniter\Exceptions\CriticalError: The required PHP extension "mysqli" is not loaded. Install and enable it to use "MySQLi" driver.
+[Method: CLI, Route: migrate]
+in SYSTEMPATH/Database/Database.php on line 186.
+ 1 SYSTEMPATH/Database/Database.php(61): CodeIgniter\Database\Database->checkDbExtension()
+ 2 SYSTEMPATH/Database/Config.php(77): CodeIgniter\Database\Database->load()
+ 3 SYSTEMPATH/Common.php(404): CodeIgniter\Database\Config::connect()
+ 4 SYSTEMPATH/Database/MigrationRunner.php(156): db_connect()
+ 5 SYSTEMPATH/Config/Services.php(421): CodeIgniter\Database\MigrationRunner->__construct()
+ 6 SYSTEMPATH/Config/BaseService.php(325): CodeIgniter\Config\Services::migrations()
+ 7 SYSTEMPATH/Config/BaseService.php(264): CodeIgniter\Config\BaseService::__callStatic()
+ 8 SYSTEMPATH/Config/Services.php(416): CodeIgniter\Config\BaseService::getSharedInstance()
+ 9 SYSTEMPATH/Config/BaseService.php(334): CodeIgniter\Config\Services::migrations()
+10 SYSTEMPATH/Config/BaseService.php(203): CodeIgniter\Config\BaseService::__callStatic()
+11 SYSTEMPATH/Common.php(1095): CodeIgniter\Config\BaseService::get()
+12 SYSTEMPATH/Commands/Database/Migrate.php(73): service()
+13 SYSTEMPATH/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+14 SYSTEMPATH/CLI/Console.php(45): CodeIgniter\CLI\Commands->run()
+15 SYSTEMPATH/Boot.php(444): CodeIgniter\CLI\Console->run()
+16 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand()
+17 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
+ERROR - 2026-12-06 11:40:23 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MySQLi/Connection.php:210
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MySQLi/Connection.php(210): mysqli->real_connect()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(1732): CodeIgniter\Database\BaseConnection->query()
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(1752): CodeIgniter\Database\BaseConnection->listTables()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#8 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#9 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#10 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#11 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/Console.php(45): CodeIgniter\CLI\Commands->run()
+#12 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#13 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#14 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/spark(87): CodeIgniter\Boot::bootSpark()
+#15 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MySQLi/Connection.php:240
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(815): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(1732): CodeIgniter\Database\BaseConnection->query()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(1752): CodeIgniter\Database\BaseConnection->listTables()
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MigrationRunner.php(831): CodeIgniter\Database\BaseConnection->tableExists()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MigrationRunner.php(173): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Commands/Database/Migrate.php(89): CodeIgniter\Database\MigrationRunner->latest()
+#7 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/SignalTrait.php(243): CodeIgniter\Commands\Database\Migrate::{closure:CodeIgniter\Commands\Database\Migrate::run():88}()
+#8 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Commands/Database/Migrate.php(88): CodeIgniter\Commands\Database\Migrate->withSignalsBlocked()
+#9 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Migrate->run()
+#10 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/Console.php(45): CodeIgniter\CLI\Commands->run()
+#11 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#12 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#13 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/spark(87): CodeIgniter\Boot::bootSpark()
+#14 {main}
+ERROR - 2026-12-06 11:40:23 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MySQLi/Connection.php:210
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MySQLi/Connection.php(210): mysqli->real_connect()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/Config.php(108): CodeIgniter\Database\Database->loadForge()
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/Seeder.php(103): CodeIgniter\Database\Config::forge()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Commands/Database/Seed.php(71): CodeIgniter\Database\Seeder->__construct()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Seed->run()
+#7 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/Console.php(45): CodeIgniter\CLI\Commands->run()
+#8 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#9 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#10 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/spark(87): CodeIgniter\Boot::bootSpark()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/MySQLi/Connection.php:240
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/BaseConnection.php(549): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/Config.php(108): CodeIgniter\Database\Database->loadForge()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Database/Seeder.php(103): CodeIgniter\Database\Config::forge()
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Commands/Database/Seed.php(71): CodeIgniter\Database\Seeder->__construct()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/Commands.php(72): CodeIgniter\Commands\Database\Seed->run()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/CLI/Console.php(45): CodeIgniter\CLI\Commands->run()
+#7 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(444): CodeIgniter\CLI\Console->run()
+#8 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(166): CodeIgniter\Boot::runCommand()
+#9 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/spark(87): CodeIgniter\Boot::bootSpark()
+#10 {main}
+CRITICAL - 2026-12-06 11:40:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost'
+[Method: CLI, Route: db:seed/ShopEaseSeeder]
+in SYSTEMPATH/Database/BaseConnection.php on line 600.
+ 1 SYSTEMPATH/Database/Database.php(76): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH/Database/Config.php(108): CodeIgniter\Database\Database->loadForge()
+ 3 SYSTEMPATH/Database/Seeder.php(103): CodeIgniter\Database\Config::forge()
+ 4 SYSTEMPATH/Commands/Database/Seed.php(71): CodeIgniter\Database\Seeder->__construct()
+ 5 SYSTEMPATH/CLI/Commands.php(72): CodeIgniter\Commands\Database\Seed->run()
+ 6 SYSTEMPATH/CLI/Console.php(45): CodeIgniter\CLI\Commands->run()
+ 7 SYSTEMPATH/Boot.php(444): CodeIgniter\CLI\Console->run()
+ 8 SYSTEMPATH/Boot.php(166): CodeIgniter\Boot::runCommand()
+ 9 ROOTPATH/spark(87): CodeIgniter\Boot::bootSpark()
+CRITICAL - 2026-12-06 11:46:37 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:46:43 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:46:43 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:46:58 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:12 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:17 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:20 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:25 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:31 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:33 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:43 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:49 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:52 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:47:56 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:01 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:02 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:13 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:15 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:18 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:29 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:40 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:43 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:49 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:48:51 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:49:17 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:49:26 --> CodeIgniter\Pager\Exceptions\PagerException: "default_pagination" is not a valid Pager template.
+[Method: GET, Route: katalog]
+in SYSTEMPATH/Pager/Pager.php on line 131.
+ 1 SYSTEMPATH/Pager/Pager.php(131): CodeIgniter\Pager\Exceptions\PagerException::forInvalidTemplate()
+ 2 SYSTEMPATH/Pager/Pager.php(94): CodeIgniter\Pager\Pager->displayLinks()
+ 3 APPPATH/Views/frontend/katalog.php(59): CodeIgniter\Pager\Pager->links()
+ 4 SYSTEMPATH/View/View.php(238): include('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/frontend/katalog.php')
+ 5 SYSTEMPATH/View/View.php(241): CodeIgniter\View\View->{closure:CodeIgniter\View\View::render():235}()
+ 6 SYSTEMPATH/Common.php(1268): CodeIgniter\View\View->render()
+ 7 APPPATH/Controllers/ProductController.php(45): view()
+ 8 SYSTEMPATH/CodeIgniter.php(972): App\Controllers\ProductController->katalog()
+ 9 SYSTEMPATH/CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH/CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH/Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH/Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:49:31 --> Error: Class "Locale" not found
+[Method: GET, Route: katalog]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:49:31 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:49:40 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:49:40 --> Error: Class "Locale" not found
+[Method: GET, Route: katalog]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:07 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:16 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:17 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:17 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:18 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:18 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:18 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:18 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:19 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:19 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:19 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:20 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:20 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:20 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:20 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:21 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:21 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:21 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:21 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:22 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:22 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:23 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:23 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:23 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:28 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:28 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:40 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:44 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:44 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:45 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:45 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:45 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:46 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:46 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:46 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:46 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:47 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:48 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:48 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:49 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:49 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:49 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:49 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:50 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:50 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:50 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 11:50:51 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:51 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 11:50:51 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 11:50:51 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:16:53 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:16:54 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:16:55 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:16:56 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:16:56 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:16:57 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:16:57 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:16:57 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:16:57 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:16:58 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:16:58 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:17:29 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:17:29 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:17:29 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:17:29 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:17:30 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:17:30 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:17:31 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:17:31 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:17:31 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:17:31 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:17:32 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:17:32 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:17:44 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:17:44 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:17:50 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:17:50 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:12 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:18:13 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:18:14 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:18:14 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:18:15 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+CRITICAL - 2026-12-06 12:18:15 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:15 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:16 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:16 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:17 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:17 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:47 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:47 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:48 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:48 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:49 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:49 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:49 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:49 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:50 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:50 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:50 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:50 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:18:57 --> Error: Class "Locale" not found
+[Method: GET, Route: login]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')
+CRITICAL - 2026-12-06 12:18:57 --> ErrorException: Uncaught Error: Class "Locale" not found in /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php:140
+Stack trace:
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Helpers/number_helper.php(58): format_number()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(172): number_to_size()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/app/Views/errors/html/error_exception.php(408): CodeIgniter\Debug\BaseExceptionHandler::describeMemory()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(284): include('...')
+#4 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/BaseExceptionHandler.php(287): CodeIgniter\Debug\BaseExceptionHandler->{closure:CodeIgniter\Debug\BaseExceptionHandler::render():278}()
+#5 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/ExceptionHandler.php(123): CodeIgniter\Debug\BaseExceptionHandler->render()
+#6 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Debug/Exceptions.php(149): CodeIgniter\Debug\ExceptionHandler->handle()
+#7 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler()
+#8 {main}
+  thrown
+【Previous Exception】
+Error
+Class "Locale" not found
+#0 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+#1 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+#2 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php(59): CodeIgniter\Boot::bootWeb()
+#3 /home/mendoan/Projects/PBKK/Pertemuan10/shopease/system/rewrite.php(44): require_once('...')
+#4 {main}
+[Method: GET, Route: login]
+in SYSTEMPATH/Helpers/number_helper.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-06 12:19:29 --> Error: Class "Locale" not found
+[Method: GET, Route: /]
+in SYSTEMPATH/CodeIgniter.php on line 187.
+ 1 SYSTEMPATH/Boot.php(404): CodeIgniter\CodeIgniter->initialize()
+ 2 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::initializeCodeIgniter()
+ 3 FCPATH/index.php(59): CodeIgniter\Boot::bootWeb()
+ 4 SYSTEMPATH/rewrite.php(44): require_once('/home/mendoan/Projects/PBKK/Pertemuan10/shopease/public/index.php')

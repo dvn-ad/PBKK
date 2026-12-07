@@ -1,4 +1,4 @@
-# ShopEase - Pertemuan 10,11, dan 12
+# ShopEase - Pertemuan 10, 11, dan 12
 
 Aplikasi toko online berbasis **CodeIgniter 4** dengan arsitektur **MVC**, dikembangkan sebagai praktikum mata kuliah **Web Framework**. Project ini mengimplementasikan spesifikasi sesuai dengan dokumen **HOL (Hands-On Lab)** dan **PRD (Product Requirement Document)** ShopEase.
 

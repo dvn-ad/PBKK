@@ -1,58 +1,120 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Halo Bro — Pertemuan 13
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+## Preview
 
-## About Laravel
+### Halaman `/halo` (Router langsung)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<img src="screenshot-halo.png" alt="Halaman /halo menampilkan Halo, bro" width="600">
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### Halaman `/halo-juga` (Controller + View)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+<img src="screenshot-halo-juga.png" alt="Halaman /halo-juga menampilkan halo juga, bro dalam HTML lengkap" width="600">
 
-## Learning Laravel
+## Struktur Project
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
-
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
-
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
-
-```bash
-composer require laravel/boost --dev
-
-php artisan boost:install
+```
+Pertemuan13/
+├── routes/web.php              # Daftar semua routing URL
+├── app/Http/Controllers/SiteController.php  # Controller untuk /halo-juga
+├── resources/views/halo_juga.blade.php      # View HTML lengkap
+├── .env                        # Konfigurasi lingkungan (SESSION_DRIVER=file)
+└── README.md
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+## Routing (`routes/web.php`)
 
-## Contributing
+Semua URL didaftarkan secara manual di `routes/web.php`. Ada dua route yang ditambahkan:
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+```php
+use App\Http\Controllers\SiteController;
+use Illuminate\Support\Facades\Route;
 
-## Code of Conduct
+Route::get('/', function () {
+    return view('welcome');
+});
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Route::get('/halo', function () {
+    return 'Halo, bro';
+});
 
-## Security Vulnerabilities
+Route::get('/halo-juga', [SiteController::class, 'haloJuga']);
+```
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+- `GET /halo` → langsung mengembalikan string `"Halo, bro"` dari router (tanpa controller).
+- `GET /halo-juga` → dipetakan ke method `haloJuga()` di `SiteController`.
 
-## License
+## Controller (`app/Http/Controllers/SiteController.php`)
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Dibuat dengan perintah Artisan:
+
+```bash
+php artisan make:controller SiteController
+```
+
+Controller hanya memiliki satu method yang mengembalikan view:
+
+```php
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Contracts\View\View;
+
+class SiteController extends Controller
+{
+    public function haloJuga(): View
+    {
+        return view('halo_juga');
+    }
+}
+```
+
+
+## View (`resources/views/halo_juga.blade.php`)
+
+File view berisi HTML lengkap dengan tag `<html>`, `<head>`, dan `<body>`:
+
+```html
+<html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+        halo juga, bro
+    </body>
+</html>
+```
+
+Method `view('halo_juga')` akan mencari file `resources/views/halo_juga.blade.php` dan merendernya ke browser.
+
+## Cara Menjalankan
+
+Pastikan PHP dan Composer sudah terpasang, lalu jalankan server development:
+
+```bash
+composer install
+php artisan serve
+```
+
+Buka browser dan kunjungi:
+
+- `http://localhost:8000/halo`
+- `http://localhost:8000/halo-juga`
+
+## Catatan Lingkungan
+
+Driver sesi diatur ke `file` (bukan `database`) di `.env` karena ekstensi PDO SQLite tidak tersedia di lingkungan ini:
+
+```
+SESSION_DRIVER=file
+```
+
+Ini mencegah error `could not find driver` saat mengakses halaman yang menggunakan sesi Laravel.
+
+## Teknologi
+
+- [Laravel Framework](https://laravel.com) (v13)
+- PHP 8.5
+- Composer
+
+---

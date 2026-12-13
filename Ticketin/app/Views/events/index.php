@@ -1,42 +1,71 @@
 <?= $this->extend('layouts/main') ?>
 <?= $this->section('content') ?>
-<div class="d-flex justify-content-between align-items-center mb-4">
-    <h2>Daftar Acara</h2>
-    <a href="/events" class="btn btn-outline-primary"><i class="bi bi-search"></i> Cari Acara</a>
+
+<div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+    <div>
+        <h2 class="fw-bold mb-1">Katalog Acara</h2>
+        <p class="text-muted mb-0">Temukan acara seminar, workshop, konser, dan festival yang tersedia.</p>
+    </div>
+    <?php if (!empty($events)): ?>
+        <span class="badge rounded-pill bg-primary-subtle text-primary fs-6 px-3 py-2">
+            <?= count($events) ?> Acara Tersedia
+        </span>
+    <?php endif; ?>
 </div>
 
 <?php if (empty($events)): ?>
-    <div class="text-center text-muted py-4">Belum ada acara yang tersedia.</div>
+    <div class="card p-5 text-center text-muted">
+        <i class="bi bi-calendar-x fs-1 mb-2"></i>
+        <div>Belum ada acara yang tersedia.</div>
+    </div>
 <?php else: ?>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
         <?php foreach ($events as $event): ?>
         <div class="col">
-            <div class="card h-100 shadow-sm">
-                <?php if ($event['poster']): ?>
-                    <img src="<?= base_url($event['poster']) ?>" class="card-img-top" alt="<?= esc($event['event_name']) ?>" style="height:180px; object-fit:cover;">
-                <?php else: ?>
-                    <div class="card-img-top bg-light d-flex align-items-center justify-content-center" style="height:180px;">
-                        <span class="text-muted">Tanpa Poster</span>
-                    </div>
-                <?php endif; ?>
-                <div class="card-body">
-                    <h5 class="card-title"><?= esc($event['event_name']) ?></h5>
-                    <p class="card-text small text-muted mb-2">
-                        <i class="bi bi-calendar-event"></i> <?= esc($event['event_date']) ?> |
-                        <i class="bi bi-geo-alt"></i> <?= esc($event['venue']) ?>
-                    </p>
-                    <?php if (!empty($event['ticket_categories'])): ?>
-                        <div class="mb-2">
-                            <?php foreach (array_slice($event['ticket_categories'], 0, 3) as $tc): ?>
-                                <span class="badge bg-primary"><?= esc($tc['ticket_name']) ?> Rp<?= number_format($tc['price'], 0, ',', '.') ?></span>
-                            <?php endforeach; ?>
+            <div class="card event-card h-100">
+                <div class="poster-wrap">
+                    <?php if ($event['poster']): ?>
+                        <img src="<?= base_url($event['poster']) ?>" class="w-100 event-poster" alt="<?= esc($event['event_name']) ?>">
+                    <?php else: ?>
+                        <div class="w-100 event-poster d-flex flex-column align-items-center justify-content-center text-muted">
+                            <i class="bi bi-image fs-2 mb-1"></i>
+                            <small>Tanpa Poster</small>
                         </div>
                     <?php endif; ?>
-                    <a href="/events/<?= esc($event['slug']) ?>" class="btn btn-primary w-100 btn-sm">Pesan Tiket</a>
+                </div>
+                <div class="card-body d-flex flex-column p-4">
+                    <div class="mb-2">
+                        <span class="badge rounded-pill bg-primary-subtle text-primary">
+                            <i class="bi bi-calendar-event me-1"></i><?= esc($event['event_date']) ?>
+                        </span>
+                    </div>
+                    <h5 class="card-title fw-bold mb-2"><?= esc($event['event_name']) ?></h5>
+                    <p class="card-text small text-muted mb-3">
+                        <i class="bi bi-geo-alt me-1 text-danger"></i><?= esc($event['venue']) ?>
+                    </p>
+                    <?php if (!empty($event['ticket_categories'])): ?>
+                        <?php
+                        $prices = array_column($event['ticket_categories'], 'price');
+                        $minPrice = min($prices);
+                        ?>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <?php foreach (array_slice($event['ticket_categories'], 0, 3) as $tc): ?>
+                                <span class="badge bg-light text-dark border fw-medium"><?= esc($tc['ticket_name']) ?></span>
+                            <?php endforeach; ?>
+                        </div>
+                        <div class="mb-3">
+                            <div class="small text-muted">Mulai dari</div>
+                            <div class="fs-5 fw-bold text-primary">Rp<?= number_format($minPrice, 0, ',', '.') ?></div>
+                        </div>
+                    <?php endif; ?>
+                    <a href="/events/<?= esc($event['slug']) ?>" class="btn btn-primary w-100 mt-auto">
+                        <i class="bi bi-ticket-perforated me-1"></i> Lihat Detail &amp; Pesan
+                    </a>
                 </div>
             </div>
         </div>
         <?php endforeach; ?>
     </div>
 <?php endif; ?>
+
 <?= $this->endSection() ?>

@@ -1,6 +1,6 @@
 # TIKETIN — Online Ticket Booking & Management System
 
-Aplikasi web pemesanan dan pengelolaan tiket berbasis **CodeIgniter 4**, **PHP 8.2+**, **MySQL/MariaDB**, dan **Bootstrap 5**. Proyek ini dibuat sebagai implementasi dari *Product Requirements Document (PRD) Aplikasi TIKETIN* dan disusun sebagai laporan tugas.
+Aplikasi web pemesanan dan pengelolaan tiket berbasis **CodeIgniter 4**, **PHP 8.2+**, **MySQL/MariaDB**, dan **Bootstrap 5**. TIKETIN menyediakan alur end-to-end mulai dari pencarian acara, pemesanan dengan reservasi stok otomatis, pembayaran, penerbitan e-ticket PDF bernomor unik, validasi check-in berdasarkan kode tiket, hingga laporan penjualan dan kehadiran.
 
 ![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
 ![CodeIgniter](https://img.shields.io/badge/CodeIgniter-4.7-EF4223?logo=codeigniter&logoColor=white)
@@ -18,13 +18,12 @@ Aplikasi web pemesanan dan pengelolaan tiket berbasis **CodeIgniter 4**, **PHP 8
 5. [Perancangan Database](#5-perancangan-database)
 6. [Alur Bisnis](#6-alur-bisnis)
 7. [Fitur & Screenshot Implementasi](#7-fitur--screenshot-implementasi)
-8. [Kesesuaian dengan PRD](#8-kesesuaian-dengan-prd)
-9. [Cara Menjalankan Aplikasi](#9-cara-menjalankan-aplikasi)
-10. [Akun Demo](#10-akun-demo)
-11. [Pengujian](#11-pengujian)
-12. [Keamanan](#12-keamanan)
-13. [Keterbatasan & Rekomendasi](#13-keterbatasan--rekomendasi)
-14. [Kesimpulan](#14-kesimpulan)
+8. [Cara Menjalankan Aplikasi](#8-cara-menjalankan-aplikasi)
+9. [Akun Demo](#9-akun-demo)
+10. [Pengujian](#10-pengujian)
+11. [Keamanan](#11-keamanan)
+12. [Keterbatasan & Rekomendasi](#12-keterbatasan--rekomendasi)
+13. [Kesimpulan](#13-kesimpulan)
 
 ---
 
@@ -35,8 +34,8 @@ Pemesanan tiket secara konvensional memiliki kendala berupa proses transaksi man
 Tujuan implementasi:
 
 - Menyediakan katalog acara dan informasi ketersediaan tiket secara online.
-- Mengotomatisasi pemesanan, reservasi stok, pembayaran, dan penerbitan e-ticket.
-- Menyediakan validasi tiket berbasis QR Code untuk mencegah tiket ganda.
+- Mengotomatisasi pemesanan, reservasi stok, pembayaran, dan penerbitan e-ticket PDF.
+- Menyediakan validasi check-in berbasis kode tiket unik (`ticket_code`) untuk mencegah penggunaan ganda.
 - Menyediakan dashboard dan laporan penjualan/kehadiran bagi pengelola.
 - Menerapkan RBAC, transaksi database, dan pengamanan stok agar tidak terjadi *overselling*.
 
@@ -50,8 +49,8 @@ Tujuan implementasi:
 |---|---|
 | **Super Admin** | Akses penuh: pengguna, acara, kategori, tiket, pembayaran, laporan |
 | **Event Organizer** | Mengelola acara dan kategori tiket miliknya sendiri |
-| **Ticket Officer** | Memindai QR Code, memvalidasi tiket, melihat riwayat check-in |
-| **Customer** | Mencari acara, memesan, membayar, mengunduh e-ticket, melihat riwayat |
+| **Ticket Officer** | Memvalidasi kode tiket unik (`ticket_code`), mencatat check-in, dan melihat riwayat check-in |
+| **Customer** | Mencari acara, memesan, membayar, mengunduh e-ticket PDF, melihat riwayat |
 
 ### 2.2 Matriks Hak Akses
 
@@ -63,7 +62,7 @@ Tujuan implementasi:
 | Kelola tiket | ✅ | ✅ (miliknya) | — | — |
 | Pemesanan | ✅ | — | — | ✅ |
 | Verifikasi pembayaran | ✅ | — | — | — |
-| Validasi QR | ✅ | ✅ | ✅ | — |
+| Validasi kode tiket | ✅ | ✅ | ✅ | — |
 | Laporan | ✅ | ✅ (miliknya) | Riwayat | Riwayat sendiri |
 
 Otorisasi diterapkan melalui filter `auth` dan `role` pada `app/Config/Routes.php`, ditambah pengecekan kepemilikan data di controller.
@@ -76,21 +75,20 @@ Otorisasi diterapkan melalui filter `auth` dan `role` pada `app/Config/Routes.ph
 
 ```
 Client (Browser)
-   │  HTML5, CSS3, JavaScript, Bootstrap 5
+   │  HTML5, CSS3, JavaScript, Bootstrap 5 (Plus Jakarta Sans)
    ▼
 Presentation Layer — CodeIgniter Views
    ▼
 Application Layer — Controllers → Services → Models
    │  Auth & Role Filter, CSRF, Server-side Validation
    ▼
-Data Layer — MySQL / MariaDB (17 migrasi, 13 tabel utama)
+Data Layer — MySQL / MariaDB (18 migrasi, 13 tabel utama)
    │
    ├── Dompdf            → PDF e-ticket
-   ├── BaconQrCode       → QR Code asli
    └── Webhook Payment   → simulasi payment gateway
 ```
 
-Pola yang digunakan adalah **MVC + Service Layer**. Controller menangani request/response, Service menangani logika bisnis (booking, stok, pembayaran, tiket, QR, laporan), dan Model menangani akses data.
+Pola yang digunakan adalah **MVC + Service Layer**. Controller menangani request/response, Service menangani logika bisnis (booking, stok, pembayaran, tiket, laporan), dan Model menangani akses data.
 
 ### 3.2 Teknologi
 
@@ -100,8 +98,8 @@ Pola yang digunakan adalah **MVC + Service Layer**. Controller menangani request
 | Bahasa | PHP 8.2+ |
 | Database | MySQL 8 / MariaDB |
 | Frontend | HTML5, CSS3, JavaScript, Bootstrap 5.3 |
+| Tipografi | Plus Jakarta Sans (Google Fonts) |
 | Icon | Bootstrap Icons |
-| QR Code | `bacon/bacon-qr-code` |
 | PDF | `dompdf/dompdf` 3.1 |
 | Testing | PHPUnit 10.5 |
 | Version Control | Git |
@@ -112,11 +110,11 @@ Pola yang digunakan adalah **MVC + Service Layer**. Controller menangani request
 |---|---|
 | Controller | 14 |
 | Model | 13 |
-| Service | 5 |
-| Migrasi | 17 |
+| Service | 4 |
+| Migrasi | 18 |
 | Seeder | 3 (Roles, Users, Demo) |
 | View | 37 file |
-| Baris kode `app/` | ± 11.000 baris |
+| Baris kode `app/` | ± 11.665 baris |
 
 ---
 
@@ -129,11 +127,11 @@ Ticketin/
 │   ├── Config/                  # Routes, Filters, Security, App, dll.
 │   ├── Controllers/             # Auth, Event, Ticket, Booking, Payment, dll.
 │   ├── Database/
-│   │   ├── Migrations/          # 17 migrasi skema
+│   │   ├── Migrations/          # 18 migrasi skema (termasuk drop qr_token)
 │   │   └── Seeds/               # RolesSeeder, UsersSeeder, DemoSeeder
 │   ├── Filters/                 # AuthFilter, RoleFilter
 │   ├── Models/                  # 13 model
-│   ├── Services/                # Booking, Payment, Ticket, QRCode, Report
+│   ├── Services/                # Booking, Payment, Ticket, Report
 │   └── Views/
 │       ├── admin/               # Dashboard & CRUD admin
 │       ├── auth/                # Login & register
@@ -142,7 +140,7 @@ Ticketin/
 │       ├── etickets/            # Tiket saya + template PDF
 │       ├── events/              # Katalog & detail acara
 │       ├── layouts/             # Layout utama Bootstrap 5
-│       ├── officer/             # Dashboard, scan, riwayat
+│       ├── officer/             # Dashboard, validasi kode tiket, riwayat
 │       ├── organizer/           # Dashboard organizer
 │       ├── payments/            # Halaman pembayaran
 │       └── reports/             # Laporan penjualan/peserta/kehadiran
@@ -153,7 +151,7 @@ Ticketin/
 │   ├── logs/
 │   ├── session/
 │   └── uploads/
-├── docs/screenshots/            # Screenshot implementasi
+├── docs/screenshots/            # Screenshot implementasi terbaru
 ├── tests/
 ├── composer.json
 ├── spark
@@ -164,7 +162,7 @@ Ticketin/
 
 ## 5. Perancangan Database
 
-Database menggunakan pendekatan relasional dengan **13 tabel utama**, foreign key, unique index, dan soft delete pada data master.
+Database menggunakan pendekatan relasional dengan **13 tabel utama**, foreign key, unique index, dan soft delete pada data master. Kolom `qr_token` pada tabel `e_tickets` telah dihapus melalui migrasi `20261213000018_DropQrTokenFromETickets.php`.
 
 ### 5.1 ERD
 
@@ -201,7 +199,7 @@ erDiagram
 | 7 | `booking_items` | Detail tiket + data peserta |
 | 8 | `payments` | Informasi pembayaran |
 | 9 | `payment_logs` | Riwayat callback/webhook pembayaran |
-| 10 | `e_tickets` | Tiket elektronik + QR token |
+| 10 | `e_tickets` | Tiket elektronik dengan `ticket_code` unik |
 | 11 | `check_ins` | Data validasi/check-in |
 | 12 | `activity_logs` | Riwayat aktivitas |
 | 13 | `event_officers` | Relasi petugas dengan acara |
@@ -209,7 +207,7 @@ erDiagram
 ### 5.3 Aturan Integritas & Stok
 
 - Foreign key menjaga relasi antar tabel.
-- Unique index pada `email`, `booking_code`, `ticket_code`, `qr_token`, `payment_reference`, dan `check_ins.e_ticket_id`.
+- Unique index pada `email`, `booking_code`, `ticket_code`, `payment_reference`, dan `check_ins.e_ticket_id`.
 - Harga disimpan sebagai *snapshot* pada `booking_items.unit_price`.
 - Stok dihitung: `Available = Quota − Reserved Qty − Sold Qty`.
 - Reservasi stok dilakukan di dalam transaksi database dengan `SELECT ... FOR UPDATE`.
@@ -234,9 +232,9 @@ flowchart TD
     J --> K{Verifikasi pembayaran}
     K -- Ditolak / kedaluwarsa --> L[Booking Expired, stok dilepas]
     K -- Lunas --> M[Booking Paid]
-    M --> N[Generate e-ticket + QR Code]
+    M --> N[Generate e-ticket dengan ticket_code unik]
     N --> O[Customer unduh PDF]
-    O --> P[Officer scan QR saat check-in]
+    O --> P[Officer validasi kode tiket saat check-in]
     P --> Q{Valid & belum digunakan?}
     Q -- Tidak --> R[Tolak tiket]
     Q -- Ya --> S[Tiket Used + catat check-in]
@@ -248,8 +246,8 @@ Alur yang diimplementasikan:
 1. **Booking** (`POST /customer/bookings`) → `BookingService::createBooking()` membuat booking, item, payment Pending, dan mereservasi stok dalam satu transaksi.
 2. **Pembayaran** → customer mengajukan metode pembayaran; admin memverifikasi manual atau payment gateway mengirim webhook.
 3. **Verifikasi** → `PaymentService::finalize()` mengubah status, memindahkan stok ke `sold`, dan memanggil `TicketService::generateETickets()`.
-4. **E-Ticket** → setiap kuantitas tiket menghasilkan satu `e_tickets` dengan `ticket_code` dan `qr_token` acak.
-5. **Check-in** → `ValidationController::verify()` mengunci baris tiket, mengecek status booking Paid, menandai tiket `Used`, dan mencatat `check_ins`.
+4. **E-Ticket** → setiap kuantitas tiket menghasilkan satu baris `e_tickets` dengan `ticket_code` acak unik.
+5. **Check-in** → `ValidationController::verify()` mengunci baris tiket berdasarkan `ticket_code`, mengecek status booking Paid, menandai tiket `Used`, dan mencatat `check_ins`.
 6. **Expiry** → perintah `php spark booking:expire` membatalkan booking Pending yang melewati batas waktu dan melepas stok.
 
 ---
@@ -258,7 +256,7 @@ Alur yang diimplementasikan:
 
 ### 7.1 Autentikasi & Registrasi
 
-Fitur: registrasi customer, login email/password, logout, hashing password (`password_hash`), session, dan redirect dashboard sesuai role.
+Fitur: registrasi customer, login email/password, logout, hashing password (`password_hash`), session, dan redirect dashboard sesuai role dengan tampilan kartu autentikasi modern.
 
 <p align="center">
   <img src="docs/screenshots/01-login.png" alt="Halaman Login" width="820">
@@ -276,25 +274,25 @@ Fitur: registrasi customer, login email/password, logout, hashing password (`pas
 
 ### 7.2 Katalog Acara (Customer Portal)
 
-Fitur: homepage dengan hero section, daftar acara terpublikasi, poster acara, kategori tiket, harga, detail acara, jadwal, lokasi, dan ketersediaan stok.
+Fitur: homepage dengan hero banner gradien, strip keunggulan layanan, daftar acara terpublikasi dengan poster, badge jadwal/lokasi, harga mulai, halaman katalog acara, serta detail acara dengan kategori tiket, sisa stok, dan tombol pesan yang terhubung langsung ke form booking.
 
 <p align="center">
   <img src="docs/screenshots/03-home.png" alt="Homepage" width="900">
 </p>
 
-<p align="center"><em>Gambar 3 — Homepage dengan daftar acara populer.</em></p>
+<p align="center"><em>Gambar 3 — Homepage dengan hero banner modern dan daftar acara populer.</em></p>
 
 <p align="center">
   <img src="docs/screenshots/04-events.png" alt="Daftar Acara" width="900">
 </p>
 
-<p align="center"><em>Gambar 4 — Halaman katalog acara.</em></p>
+<p align="center"><em>Gambar 4 — Halaman katalog acara dengan kartu modern dan harga mulai.</em></p>
 
 <p align="center">
   <img src="docs/screenshots/05-event-detail.png" alt="Detail Acara" width="900">
 </p>
 
-<p align="center"><em>Gambar 5 — Detail acara: jadwal, lokasi, kategori, harga, dan sisa tiket.</em></p>
+<p align="center"><em>Gambar 5 — Detail acara: jadwal, lokasi, penyelenggara, kategori tiket, dan sisa stok.</em></p>
 
 ---
 
@@ -328,21 +326,21 @@ Fitur: statistik pemesanan, form pemesanan (data peserta, jumlah tiket), perhitu
 
 ---
 
-### 7.4 E-Ticket & QR Code
+### 7.4 E-Ticket & Unduh PDF
 
-Fitur: e-ticket diterbitkan setelah pembayaran terverifikasi, kode tiket unik, QR token acak 64 karakter, tampilan tiket di akun customer, dan unduh PDF berisi QR asli.
+Fitur: e-ticket diterbitkan setelah pembayaran terverifikasi dalam tampilan *ticket stub* modern berisi `ticket_code` unik, tombol salin kode (*copy to clipboard*), status tiket (`Valid`/`Used`), dan unduh PDF menggunakan Dompdf tanpa QR Code.
 
 <p align="center">
   <img src="docs/screenshots/07-my-tickets.png" alt="Tiket Saya" width="900">
 </p>
 
-<p align="center"><em>Gambar 10 — Halaman “Tiket Saya” dengan QR Code asli dan status tiket.</em></p>
+<p align="center"><em>Gambar 10 — Halaman “Tiket Saya” dengan kode tiket unik, tombol salin, dan status tiket.</em></p>
 
 <p align="center">
   <img src="docs/screenshots/23-e-ticket-pdf.png" alt="PDF E-Ticket" width="760">
 </p>
 
-<p align="center"><em>Gambar 11 — E-ticket PDF: data peserta, acara, kategori, status, dan QR Code.</em></p>
+<p align="center"><em>Gambar 11 — E-ticket PDF: informasi acara, peserta, nomor booking, dan panel kode tiket check-in.</em></p>
 
 ---
 
@@ -438,108 +436,46 @@ Fitur: ringkasan acara yang dikelola, total kuota, tiket terjual/tersedia, penda
 
 ---
 
-### 7.11 Validasi QR Code (Ticket Officer)
+### 7.11 Validasi Kode Tiket (Ticket Officer)
 
-Fitur: pemindaian QR melalui kamera (library `html5-qrcode`) dengan fallback input token manual, pengecekan status pembayaran dan status tiket, penolakan tiket yang sudah digunakan, pencatatan check-in, dan riwayat check-in.
-
-<p align="center">
-  <img src="docs/screenshots/20-officer-scan.png" alt="Scan QR" width="900">
-</p>
-
-<p align="center"><em>Gambar 21 — Halaman pemindaian QR; kamera tidak aktif pada mode screenshot sehingga digunakan input token manual.</em></p>
+Fitur: dashboard petugas dengan ringkasan statistik check-in, halaman validasi kode tiket manual (`/officer/validate`) tanpa kamera/QR, pengecekan status pembayaran dan status tiket dengan locking baris database, penolakan otomatis tiket yang sudah digunakan, pencatatan check-in, dan riwayat check-in.
 
 <p align="center">
-  <img src="docs/screenshots/21-officer-validation-success.png" alt="Hasil Validasi" width="900">
+  <img src="docs/screenshots/20-officer-dashboard.png" alt="Dashboard Petugas" width="900">
 </p>
 
-<p align="center"><em>Gambar 22 — Hasil validasi tiket berhasil (check-in).</em></p>
+<p align="center"><em>Gambar 21 — Dashboard Ticket Officer dengan ringkasan check-in.</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/20-officer-validate.png" alt="Form Validasi Kode Tiket" width="900">
+</p>
+
+<p align="center"><em>Gambar 22 — Halaman validasi kode tiket manual untuk check-in peserta.</em></p>
+
+<p align="center">
+  <img src="docs/screenshots/21-officer-validation-result.png" alt="Hasil Validasi Kode Tiket" width="900">
+</p>
+
+<p align="center"><em>Gambar 23 — Umpan balik validasi tiket (penolakan otomatis tiket yang sudah digunakan).</em></p>
 
 <p align="center">
   <img src="docs/screenshots/22-officer-history.png" alt="Riwayat Check-in" width="900">
 </p>
 
-<p align="center"><em>Gambar 23 — Riwayat check-in tiket.</em></p>
+<p align="center"><em>Gambar 24 — Riwayat check-in tiket.</em></p>
 
 ---
 
-### 7.12 Tampilan Responsif (Mobile)
+## 8. Cara Menjalankan Aplikasi
 
-<p align="center">
-  <img src="docs/screenshots/24-mobile-home.png" alt="Tampilan Mobile" width="320">
-</p>
-
-<p align="center"><em>Gambar 24 — Tampilan homepage pada perangkat mobile (390 px).</em></p>
-
----
-
-## 8. Kesesuaian dengan PRD
-
-### 8.1 Ringkasan per Modul
-
-| Modul PRD | FR | Terpenuhi Penuh | Sebagian | Belum |
-|---|---:|---:|---:|---:|
-| Authentication & Authorization | 7 | 6 | 0 | 1 |
-| Event Management | 10 | 9 | 0 | 1 |
-| Ticket Management | 8 | 8 | 0 | 0 |
-| Booking | 10 | 10 | 0 | 0 |
-| Payment | 9 | 6 | 1 | 2 |
-| E-Ticket | 7 | 6 | 0 | 1 |
-| QR Validation | 9 | 9 | 0 | 0 |
-| Reporting | 8 | 1 | 5 | 2 |
-| **Total** | **68** | **55 (81%)** | **6 (9%)** | **7 (10%)** |
-
-### 8.2 FR yang Belum / Sebagian
-
-| ID | Kebutuhan | Status | Keterangan |
-|---|---|---|---|
-| FR-004 | Lupa & reset password | ❌ Belum | Belum ada halaman/token reset password |
-| FR-017 | Pencarian & filter acara | ❌ Belum | Katalog belum memiliki form search/filter |
-| FR-038 | Integrasi payment gateway | ❌ Belum | Masih simulasi + verifikasi manual |
-| FR-040 | Validasi callback pembayaran | ⚠️ Sebagian | Idempotency & nominal dicek; signature HMAC opsional |
-| FR-044 | Bukti transaksi | ❌ Belum | Belum ada kuitansi/PDF pembayaran |
-| FR-050 | Kirim e-ticket via email | ❌ Belum | Belum ada konfigurasi email |
-| FR-061 | Export daftar acara (PDF/Excel) | ❌ Belum | Hanya tabel HTML |
-| FR-062 | Export penjualan (PDF/Excel) | ⚠️ Sebagian | Laporan tersedia dalam HTML |
-| FR-063 | Export transaksi pembayaran | ❌ Belum | Hanya tabel HTML |
-| FR-064 | Export pendapatan per acara | ⚠️ Sebagian | Tampil di laporan HTML |
-| FR-065 | Export penjualan per kategori | ⚠️ Sebagian | Tampil di laporan HTML |
-| FR-066 | Export daftar peserta | ⚠️ Sebagian | Tampil di laporan HTML |
-| FR-067 | Export kehadiran | ⚠️ Sebagian | Tampil di laporan HTML |
-
-### 8.3 Non-Functional Requirements
-
-| NFR | Status | Keterangan |
-|---|---|---|
-| NFR-001 Performance | ⚠️ | Belum dilakukan uji beban; halaman lokal responsif |
-| NFR-002 Password hashing | ✅ | `password_hash()` / `password_verify()` |
-| NFR-003 HTTPS | ⚙️ | Konfigurasi tersedia; produksi wajib HTTPS |
-| NFR-004 CSRF Protection | ✅ | Filter CSRF global aktif, token di seluruh form |
-| NFR-005 Validasi server | ✅ | CI4 Validation di controller |
-| NFR-006 SQLi & XSS | ✅ | Query Builder/parameter binding + `esc()` |
-| NFR-007 Database transaction | ✅ | Booking, stok, pembayaran, check-in |
-| NFR-008 Scalability | ⚠️ | Belum diuji multi-instance |
-| NFR-009 Usability | ✅ | UI Bootstrap 5, navigasi jelas |
-| NFR-010 Compatibility | ✅ | Browser modern desktop/mobile |
-| NFR-011 Responsive | ✅ | Grid Bootstrap responsif |
-| NFR-012 Availability | ⚠️ | Bergantung infrastruktur deployment |
-| NFR-013 Maintainability | ✅ | MVC + Service Layer |
-| NFR-014 Backup | ❌ | Belum ada otomatisasi backup |
-| NFR-015 Audit | ⚠️ | Tabel `activity_logs` tersedia, belum dipakai UI |
-
-> Catatan: penilaian kesesuaian dilakukan secara internal berdasarkan pembacaan PRD dan pengujian manual, bukan audit formal.
-
----
-
-## 9. Cara Menjalankan Aplikasi
-
-### 9.1 Prasyarat
+### 8.1 Prasyarat
 
 - PHP **8.2+** dengan ekstensi: `intl`, `mysqli`, `mbstring`, `iconv`, `dom`, `xml`, `xmlwriter`, `zip`, `curl`
 - Composer
 - MySQL 8 / MariaDB
 - Web server (Apache/Nginx) atau PHP built-in server
 
-### 9.2 Instalasi
+### 8.2 Instalasi
 
 ```bash
 git clone <repository> Ticketin
@@ -568,7 +504,7 @@ database.default.port = 3306
 payment.webhookSecret = 'ganti-dengan-secret-anda'
 ```
 
-### 9.3 Migrasi & Seeder
+### 8.3 Migrasi & Seeder
 
 ```bash
 php spark migrate
@@ -578,7 +514,7 @@ php spark db:seed DemoSeeder
 
 > `RolesSeeder` tidak wajib dijalankan karena role dasar sudah dibuat oleh migrasi `CreateRoles`. Seluruh seeder bersifat idempoten (aman dijalankan ulang).
 
-### 9.4 Menjalankan Server
+### 8.4 Menjalankan Server
 
 ```bash
 php spark serve --port 8080
@@ -586,7 +522,7 @@ php spark serve --port 8080
 
 Buka `http://localhost:8080`.
 
-Jika ekstensi PHP belum aktif di `php.ini` (seperti pada lingkungan pengembangan laporan ini), jalankan server built-in secara langsung:
+Jika ekstensi PHP belum aktif di `php.ini`, jalankan server built-in secara langsung:
 
 ```bash
 php -d extension=intl.so \
@@ -597,7 +533,7 @@ php -d extension=intl.so \
     vendor/codeigniter4/framework/system/rewrite.php
 ```
 
-### 9.5 Penjadwalan Expiry Booking
+### 8.5 Penjadwalan Expiry Booking
 
 ```bash
 php spark booking:expire
@@ -609,7 +545,7 @@ Tambahkan cron (setiap 5 menit) pada server:
 */5 * * * * cd /path/to/Ticketin && php spark booking:expire >> writable/logs/expire.log 2>&1
 ```
 
-### 9.6 Webhook Pembayaran (Opsional)
+### 8.6 Webhook Pembayaran (Opsional)
 
 ```
 POST /webhooks/payment
@@ -628,7 +564,7 @@ Jika `payment.webhookSecret` diisi, signature diverifikasi dengan HMAC-SHA256. J
 
 ---
 
-## 10. Akun Demo
+## 9. Akun Demo
 
 | Role | Email | Password |
 |---|---|---|
@@ -647,9 +583,9 @@ Data demo yang disediakan `DemoSeeder`:
 
 ---
 
-## 11. Pengujian
+## 10. Pengujian
 
-### 11.1 Pengujian Manual (UAT)
+### 10.1 Pengujian Manual (UAT)
 
 | No | Skenario | Hasil | Keterangan |
 |---:|---|---|---|
@@ -659,25 +595,22 @@ Data demo yang disediakan `DemoSeeder`:
 | 4 | Customer memesan tiket | ✅ Berhasil | Booking + reservasi stok terbentuk |
 | 5 | Customer membayar | ✅ Berhasil | Status Paid setelah verifikasi admin |
 | 6 | Pembayaran kedaluwarsa | ✅ Berhasil | Booking Expired & stok dilepas |
-| 7 | Generate e-ticket + QR | ✅ Berhasil | PDF berisi QR asli |
-| 8 | Officer scan tiket valid | ✅ Berhasil | Check-in tercatat, tiket Used |
-| 9 | Officer scan tiket terpakai | ✅ Berhasil | Ditolak sistem |
-| 10 | Cetak laporan PDF | ❌ Belum | Laporan masih HTML; PDF baru untuk e-ticket |
+| 7 | Generate e-ticket PDF | ✅ Berhasil | PDF tampil rapi dengan kode tiket unik |
+| 8 | Officer validasi tiket valid | ✅ Berhasil | Check-in tercatat, tiket berubah menjadi Used |
+| 9 | Officer validasi tiket terpakai | ✅ Berhasil | Ditolak otomatis oleh sistem |
 
-**Hasil: 9 dari 10 skenario UAT berhasil.**
-
-### 11.2 Pengujian Teknis
+### 10.2 Pengujian Teknis
 
 - **CSRF**: POST tanpa token ditolak (redirect dengan error validasi).
 - **Otorisasi**: Customer diarahkan keluar dari `/admin/*`; Organizer tidak dapat membuka manajemen pengguna.
 - **Stok**: Booking menambah `reserved_qty`; verifikasi pembayaran memindahkannya ke `sold_qty`; expiry mengembalikan stok.
-- **QR**: Token 64 hex karakter, unik per tiket, dan divalidasi di server.
-- **Check-in ganda**: Ditolak melalui pengecekan status + unique index `check_ins.e_ticket_id`.
-- **PDF**: E-ticket berhasil dirender Dompdf dan QR dapat dipindai.
+- **Kode Tiket**: `ticket_code` unik per tiket, dihasilkan acak (`TKT` + 16 karakter hex), dan diverifikasi di server.
+- **Check-in ganda**: Ditolak melalui pengecekan status, locking `SELECT ... FOR UPDATE`, dan unique index `check_ins.e_ticket_id`.
+- **PDF**: E-ticket berhasil dirender Dompdf tanpa dependensi QR eksternal.
 
-### 11.3 Unit Test
+### 10.3 Unit Test
 
-Repositori masih memuat contoh test bawaan CodeIgniter. Belum ada unit test khusus untuk modul PRD. Untuk menjalankan:
+Repositori masih memuat contoh test bawaan CodeIgniter. Belum ada unit test khusus untuk modul bisnis. Untuk menjalankan:
 
 ```bash
 php spark test
@@ -689,7 +622,7 @@ vendor/bin/phpunit
 
 ---
 
-## 12. Keamanan
+## 11. Keamanan
 
 | Aspek | Implementasi |
 |---|---|
@@ -699,8 +632,8 @@ vendor/bin/phpunit
 | SQL Injection | Query Builder dan parameter binding |
 | Otorisasi | Filter `auth` + `role`, pengecekan kepemilikan data |
 | Upload | Validasi MIME (`jpg/png/webp`), ukuran maks. 2 MB, nama acak, `.htaccess` melarang eksekusi |
-| QR | Token acak 32 byte, bukan nomor urut; diverifikasi di server |
-| Stok | Transaksi database + `SELECT ... FOR UPDATE` |
+| Kode Tiket | `ticket_code` unik per tiket, acak 8 byte hex, divalidasi di server |
+| Stok & Check-in | Transaksi database + `SELECT ... FOR UPDATE` + unique index `check_ins.e_ticket_id` |
 | Callback | Idempotency `gateway_event_id`, cek nominal, HMAC opsional |
 | Session | Disimpan di `writable/session`, cookie `HttpOnly` |
 
@@ -708,28 +641,28 @@ Catatan: HTTPS dan `forceGlobalSecureRequests` wajib diaktifkan pada lingkungan 
 
 ---
 
-## 13. Keterbatasan & Rekomendasi
+## 12. Keterbatasan & Rekomendasi
 
-### 13.1 Keterbatasan Saat Ini
+### 12.1 Keterbatasan Saat Ini
 
-1. **Payment gateway masih simulasi**; belum terhubung ke Midtrans/Xendit/OVO dll.
-2. **Belum ada email/WhatsApp** untuk pengiriman e-ticket.
+1. **Payment gateway masih simulasi**; belum terhubung ke Midtrans/Xendit secara langsung.
+2. **Belum ada email/WhatsApp** untuk pengiriman e-ticket otomatis.
 3. **Laporan belum dapat diexport** ke PDF/Excel (kecuali e-ticket PDF).
 4. **Belum ada halaman lupa/reset password, profil customer, dan ubah password.**
 5. **Belum ada halaman admin untuk daftar booking, daftar e-ticket, dan pengaturan aplikasi.**
-6. **Pencarian/filter acara** belum tersedia.
+6. **Pencarian/filter acara** belum tersedia pada katalog.
 7. **`activity_logs` dan `event_officers`** sudah ada di skema tetapi belum digunakan di UI.
 8. **Chart.js dan DataTables** belum diintegrasikan; dashboard masih berupa kartu statistik dan tabel HTML.
 9. **Unit/integration test** untuk modul bisnis belum dibuat.
 10. **Backup database** belum diotomatisasi.
 
-### 13.2 Rekomendasi Pengembangan
+### 12.2 Rekomendasi Pengembangan
 
 - Integrasikan payment gateway resmi dengan webhook tervalidasi signature.
-- Tambahkan queue/email service untuk e-ticket dan notifikasi.
+- Tambahkan queue/email service untuk pengiriman e-ticket dan notifikasi.
 - Tambahkan export PDF/Excel menggunakan Dompdf + PhpSpreadsheet.
 - Implementasikan reset password berbasis token dan verifikasi email.
-- Tambahkan pencarian, filter kategori/tanggal, dan pagination.
+- Tambahkan pencarian, filter kategori/tanggal, dan pagination pada katalog acara.
 - Gunakan Chart.js untuk grafik penjualan dan DataTables untuk tabel admin.
 - Implementasikan audit trail pada `activity_logs` dan penugasan officer pada `event_officers`.
 - Tambahkan unit test (BookingService, PaymentService, TicketService) dan integration test.
@@ -737,18 +670,17 @@ Catatan: HTTPS dan `forceGlobalSecureRequests` wajib diaktifkan pada lingkungan 
 
 ---
 
-## 14. Kesimpulan
+## 13. Kesimpulan
 
-TIKETIN telah mengimplementasikan **alur inti MVP PRD** secara end-to-end: katalog acara → pemesanan → reservasi stok → pembayaran → verifikasi → penerbitan e-ticket dengan QR asli → validasi check-in → laporan.
+TIKETIN telah mengimplementasikan alur pemesanan dan pengelolaan tiket secara end-to-end dengan arsitektur **CodeIgniter 4 MVC + Service Layer** dan antarmuka responsif berbasis **Bootstrap 5**:
 
-Berdasarkan penilaian internal:
+- Katalog acara, detail acara, dan form pemesanan dengan reservasi stok atomik.
+- Pengelolaan pembayaran, verifikasi manual admin, dan endpoint webhook opsional.
+- Penerbitan e-ticket PDF bernomor unik (`ticket_code`) tanpa dependensi QR Code.
+- Validasi check-in manual oleh Ticket Officer dengan proteksi check-in ganda di level transaksi dan database.
+- Dashboard khusus untuk keempat role serta laporan penjualan, peserta, dan kehadiran.
 
-- **55 dari 68 Functional Requirements (81%)** terpenuhi penuh.
-- **6 FR (9%)** terpenuhi sebagian.
-- **7 FR (10%)** belum diimplementasikan, terutama pada area integrasi payment gateway, email, export laporan, dan reset password.
-- **9 dari 10 skenario UAT** berhasil diuji.
-
-Dengan demikian, proyek **sudah sesuai untuk lingkup MVP dan demonstrasi tugas**, namun **belum sepenuhnya sesuai seluruh kebutuhan PRD** yang mencakup integrasi gateway nyata, export laporan, email, dan fitur akun lanjutan. Bagian [Keterbatasan & Rekomendasi](#13-keterbatasan--rekomendasi) dapat dijadikan acuan pengembangan berikutnya.
+Bagian [Keterbatasan & Rekomendasi](#12-keterbatasan--rekomendasi) dapat dijadikan acuan pengembangan berikutnya.
 
 ---
 
@@ -762,7 +694,7 @@ Dengan demikian, proyek **sudah sesuai untuk lingkup MVP dan demonstrasi tugas**
 | 4 | `04-events.png` | Katalog acara |
 | 5 | `05-event-detail.png` | Detail acara |
 | 6 | `06-customer-dashboard.png` | Dashboard customer |
-| 7 | `07-my-tickets.png` | Tiket saya + QR |
+| 7 | `07-my-tickets.png` | Tiket saya dengan kode tiket unik |
 | 8 | `08-booking-history.png` | Riwayat booking |
 | 9 | `09-booking-form.png` | Form booking |
 | 10 | `10-payment.png` | Halaman pembayaran |
@@ -775,11 +707,11 @@ Dengan demikian, proyek **sudah sesuai untuk lingkup MVP dan demonstrasi tugas**
 | 17 | `17-reports-attendance.png` | Laporan kehadiran |
 | 18 | `18-reports-attendees.png` | Daftar peserta |
 | 19 | `19-organizer-dashboard.png` | Dashboard organizer |
-| 20 | `20-officer-scan.png` | Scan QR |
-| 21 | `21-officer-validation-success.png` | Validasi berhasil |
-| 22 | `22-officer-history.png` | Riwayat check-in |
-| 23 | `23-e-ticket-pdf.png` | PDF e-ticket |
-| 24 | `24-mobile-home.png` | Tampilan mobile |
+| 20 | `20-officer-dashboard.png` | Dashboard petugas |
+| 21 | `20-officer-validate.png` | Form validasi kode tiket |
+| 22 | `21-officer-validation-result.png` | Hasil validasi kode tiket |
+| 23 | `22-officer-history.png` | Riwayat check-in |
+| 24 | `23-e-ticket-pdf.png` | PDF e-ticket |
 
 ---
 

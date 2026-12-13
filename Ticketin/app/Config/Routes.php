@@ -48,7 +48,7 @@ $routes->get('organizer/dashboard', 'DashboardController::organizer', ['filter' 
 //--------------------------------------------------------------------
 $routes->group('officer', ['filter' => ['auth', 'role:Ticket Officer,Super Admin,Event Organizer']], static function ($routes) {
     $routes->get('dashboard', 'DashboardController::officer');
-    $routes->get('scan', 'ValidationController::scan');
+    $routes->get('validate', 'ValidationController::validatePage');
     $routes->post('verify', 'ValidationController::verify');
     $routes->get('history', 'ValidationController::history');
 });

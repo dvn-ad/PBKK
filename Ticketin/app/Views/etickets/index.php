@@ -1,31 +1,88 @@
 <?= $this->extend('layouts/main') ?>
 <?= $this->section('content') ?>
-<h2>Tiket Saya</h2>
+
+<div class="d-flex flex-wrap justify-content-between align-items-end gap-2 mb-4">
+    <div>
+        <h2 class="fw-bold mb-1">Tiket Saya</h2>
+        <p class="text-muted mb-0">Tunjukkan kode tiket unik Anda kepada petugas saat proses check-in.</p>
+    </div>
+    <a href="/events" class="btn btn-outline-primary btn-sm px-3">
+        <i class="bi bi-plus-lg me-1"></i> Pesan Tiket Lagi
+    </a>
+</div>
+
 <?php if (empty($tickets)): ?>
-    <div class="text-center text-muted py-4">Belum ada tiket.</div>
+    <div class="card p-5 text-center text-muted">
+        <i class="bi bi-ticket-perforated fs-1 mb-2"></i>
+        <div class="mb-3">Anda belum memiliki e-ticket.</div>
+        <a href="/events" class="btn btn-primary mx-auto">Jelajahi Acara</a>
+    </div>
 <?php else: ?>
-    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
         <?php foreach ($tickets as $t): ?>
+        <?php $isValid = $t['status'] === 'Valid'; ?>
         <div class="col">
-            <div class="card h-100 shadow-sm">
-                <div class="card-body d-flex flex-column">
-                    <div class="text-center mb-2">
-                        <img src="<?= esc($t['qr_data_url']) ?>" alt="QR <?= esc($t['ticket_code']) ?>" style="width:120px;height:120px;">
+            <div class="ticket-stub h-100 d-flex flex-column">
+                <div class="ticket-stub-top d-flex justify-content-between align-items-start gap-2">
+                    <div>
+                        <div class="small text-uppercase" style="color:rgba(255,255,255,0.75);letter-spacing:0.06em;">E-Ticket</div>
+                        <h5 class="fw-bold mb-0"><?= esc($t['ticket_name'] ?? '-') ?></h5>
                     </div>
-                    <h5 class="card-title"><?= esc($t['ticket_name'] ?? '-') ?></h5>
-                    <p class="card-text small text-muted">
-                        <i class="bi bi-tag"></i> <?= esc($t['ticket_code']) ?> |
-                        <i class="bi bi-calendar-event"></i> <?= esc($t['event_name'] ?? '-') ?>
-                    </p>
-                    <p class="card-text small text-muted">
-                        <i class="bi bi-person"></i> <?= esc($t['attendee_name'] ?? '-') ?>
-                    </p>
-                    <span class="badge bg-<?= $t['status'] === 'Valid' ? 'success' : 'secondary' ?> mb-2"><?= esc($t['status']) ?></span>
-                    <a href="/customer/tickets/<?= esc($t['ticket_code']) ?>/pdf" class="btn btn-outline-primary w-100 btn-sm mt-auto">Unduh PDF</a>
+                    <span class="badge rounded-pill <?= $isValid ? 'bg-success' : 'bg-secondary' ?>">
+                        <?= esc($t['status']) ?>
+                    </span>
+                </div>
+
+                <div class="p-4 d-flex flex-column flex-grow-1">
+                    <div class="fw-bold text-primary mb-2"><?= esc($t['event_name'] ?? '-') ?></div>
+                    <div class="small text-muted mb-1">
+                        <i class="bi bi-calendar-event me-1"></i> <?= esc($t['event_date'] ?? '-') ?>
+                    </div>
+                    <div class="small text-muted mb-1">
+                        <i class="bi bi-geo-alt me-1"></i> <?= esc($t['venue'] ?? '-') ?>
+                    </div>
+                    <div class="small text-muted mb-3">
+                        <i class="bi bi-person me-1"></i> <?= esc($t['attendee_name'] ?? '-') ?>
+                    </div>
+
+                    <div class="ticket-code-box mt-auto">
+                        <div class="small text-muted mb-1">Kode Tiket Check-in</div>
+                        <div class="d-flex justify-content-between align-items-center gap-2">
+                            <span class="font-monospace fw-bold text-dark fs-6"><?= esc($t['ticket_code']) ?></span>
+                            <button
+                                type="button"
+                                class="btn btn-sm btn-outline-secondary py-1 px-2 btn-copy-code"
+                                data-code="<?= esc($t['ticket_code']) ?>"
+                                title="Salin kode tiket"
+                            >
+                                <i class="bi bi-clipboard"></i>
+                            </button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
         <?php endforeach; ?>
     </div>
 <?php endif; ?>
+
+<?= $this->endSection() ?>
+
+<?= $this->section('scripts') ?>
+<script>
+document.querySelectorAll('.btn-copy-code').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+        const code = btn.getAttribute('data-code');
+        try {
+            await navigator.clipboard.writeText(code);
+            btn.innerHTML = '<i class="bi bi-check2 text-success"></i>';
+            setTimeout(() => {
+                btn.innerHTML = '<i class="bi bi-clipboard"></i>';
+            }, 1500);
+        } catch (e) {
+            btn.innerHTML = '<i class="bi bi-clipboard"></i>';
+        }
+    });
+});
+</script>
 <?= $this->endSection() ?>

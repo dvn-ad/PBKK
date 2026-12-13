@@ -43,14 +43,12 @@ class TicketService
 
             for ($i = 0; $i < (int) $item['quantity']; $i++) {
                 $ticketCode = 'TKT' . strtoupper(bin2hex(random_bytes(8)));
-                $qrToken    = bin2hex(random_bytes(32)); // token acak yang sulit ditebak
 
                 $this->eTicketModel->insert([
                     'booking_item_id' => $item['id'],
                     'ticket_code'     => $ticketCode,
                     'attendee_name'   => $attendeeName,
                     'attendee_email'  => $attendeeEmail,
-                    'qr_token'        => $qrToken,
                     'status'          => 'Valid',
                     'issued_at'       => date('Y-m-d H:i:s'),
                     'created_at'      => date('Y-m-d H:i:s'),
@@ -58,7 +56,6 @@ class TicketService
 
                 $generated[] = [
                     'ticket_code' => $ticketCode,
-                    'qr_token'    => $qrToken,
                 ];
             }
         }
@@ -66,9 +63,9 @@ class TicketService
         return $generated;
     }
 
-    public function getTicketByQrToken(string $qrToken)
+    public function getTicketByTicketCode(string $ticketCode)
     {
-        return $this->eTicketModel->getValidByQrToken($qrToken);
+        return $this->eTicketModel->getValidByTicketCode($ticketCode);
     }
 
     public function markUsed(int $eTicketId): bool

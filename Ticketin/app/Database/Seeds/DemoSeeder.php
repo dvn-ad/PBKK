@@ -247,7 +247,6 @@ class DemoSeeder extends Seeder
                 'ticket_code'     => $ticketCode,
                 'attendee_name'   => $customer['name'],
                 'attendee_email'  => $customer['email'],
-                'qr_token'        => hash('sha256', 'demo-seminar-token-' . ($index + 1)),
                 'status'          => $status,
                 'issued_at'       => '2026-11-25 10:05:00',
                 'created_at'      => '2026-11-25 10:05:00',

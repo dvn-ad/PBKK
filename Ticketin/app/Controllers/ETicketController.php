@@ -27,12 +27,6 @@ class ETicketController extends BaseController
             ->orderBy('e_tickets.created_at', 'DESC')
             ->get()->getResultArray();
 
-        $qrService = \Config\Services::qrcodeservice();
-        foreach ($tickets as &$ticket) {
-            $ticket['qr_data_url'] = $qrService->generateDataUrl($ticket['qr_token'], 180);
-        }
-        unset($ticket);
-
         return view('etickets/index', [
             'title' => 'Tiket Saya - TIKETIN',
             'tickets' => $tickets,
@@ -72,12 +66,8 @@ class ETicketController extends BaseController
             return redirect()->to('/customer/tickets')->with('error', 'Bukan tiket Anda.');
         }
 
-        $qrCodeService = \Config\Services::qrcodeservice();
-        $qrHtml = $qrCodeService->generateHtmlTable($ticket['qr_token'], 4);
-
         $html = view('etickets/pdf', [
             'ticket' => $ticket,
-            'qrHtml' => $qrHtml,
         ]);
 
         $pdf = new \Dompdf\Dompdf();

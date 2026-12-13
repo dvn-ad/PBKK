@@ -30,14 +30,6 @@ class Services extends BaseService
         return new \App\Services\TicketService();
     }
 
-    public static function qrcodeservice($getShared = true)
-    {
-        if ($getShared) {
-            return static::getSharedInstance('qrcodeservice');
-        }
-        return new \App\Services\QRCodeService();
-    }
-
     public static function reportservice($getShared = true)
     {
         if ($getShared) {

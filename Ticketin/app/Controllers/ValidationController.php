@@ -16,22 +16,22 @@ class ValidationController extends BaseController
         ]);
     }
 
-    public function scan()
+    public function validatePage()
     {
         $this->requireRole(['Super Admin', 'Event Organizer', 'Ticket Officer']);
-        return view('officer/scan', [
-            'title' => 'Scan QR Tiket - TIKETIN',
+        return view('officer/validate', [
+            'title' => 'Validasi Kode Tiket - TIKETIN',
         ]);
     }
 
     public function verify()
     {
         $this->requireRole(['Super Admin', 'Event Organizer', 'Ticket Officer']);
-        $qrToken   = $this->request->getPost('qr_token');
-        $officerId = (int) session()->get('user_id');
+        $ticketCode = strtoupper(trim((string) $this->request->getPost('ticket_code')));
+        $officerId  = (int) session()->get('user_id');
 
-        if (!$qrToken) {
-            return $this->response->setJSON(['status' => 'error', 'message' => 'QR token tidak ditemukan.']);
+        if ($ticketCode === '') {
+            return $this->response->setJSON(['status' => 'error', 'message' => 'Kode tiket tidak boleh kosong.']);
         }
 
         $db = \Config\Database::connect();
@@ -40,8 +40,8 @@ class ValidationController extends BaseController
         try {
             // Kunci baris tiket agar dua petugas tidak bisa memvalidasi bersamaan.
             $ticket = $db->query(
-                'SELECT * FROM e_tickets WHERE qr_token = ? AND deleted_at IS NULL FOR UPDATE',
-                [$qrToken]
+                'SELECT * FROM e_tickets WHERE ticket_code = ? AND deleted_at IS NULL FOR UPDATE',
+                [$ticketCode]
             )->getRowArray();
 
             if (!$ticket) {
@@ -112,7 +112,7 @@ class ValidationController extends BaseController
             return $this->response->setJSON([
                 'status'      => 'rejected',
                 'message'     => 'Tiket sudah check-in atau terjadi kesalahan.',
-                'ticket_code' => $qrToken,
+                'ticket_code' => $ticketCode,
             ]);
         }
     }

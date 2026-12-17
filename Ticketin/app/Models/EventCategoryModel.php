@@ -14,6 +14,7 @@ class EventCategoryModel extends Model
     protected $useTimestamps = true;
 
     protected $validationRules = [
+        'id'            => 'permit_empty|is_natural_no_zero',
         'category_name' => 'required|max_length[100]|is_unique[event_categories.category_name,id,{id}]',
         'description'   => 'permit_empty|max_length[255]',
     ];

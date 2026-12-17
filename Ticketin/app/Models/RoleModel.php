@@ -16,6 +16,7 @@ class RoleModel extends Model
     protected $updatedField = 'updated_at';
 
     protected $validationRules = [
+        'id'        => 'permit_empty|is_natural_no_zero',
         'role_name' => 'required|max_length[50]|is_unique[roles.role_name,id,{id}]',
         'description' => 'permit_empty|max_length[255]',
     ];

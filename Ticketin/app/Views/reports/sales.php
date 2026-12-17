@@ -13,6 +13,11 @@
     <div class="col-md-2 d-flex align-items-end">
         <button class="btn btn-primary w-100">Tampilkan</button>
     </div>
+    <div class="col-md-2 d-flex align-items-end">
+        <a href="/admin/reports/sales/pdf?start_date=<?= urlencode($startDate) ?>&end_date=<?= urlencode($endDate) ?>" class="btn btn-danger w-100">
+            <i class="bi bi-file-earmark-pdf"></i> Download PDF
+        </a>
+    </div>
 </form>
 
 <div class="row mb-4">

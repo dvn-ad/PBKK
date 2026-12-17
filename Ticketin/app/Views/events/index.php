@@ -13,10 +13,25 @@
     <?php endif; ?>
 </div>
 
+<form method="get" action="/events" class="mb-4">
+    <div class="input-group">
+        <span class="input-group-text bg-white"><i class="bi bi-search text-muted"></i></span>
+        <input type="text" name="q" class="form-control" placeholder="Cari nama acara atau lokasi..." value="<?= esc($keyword ?? '') ?>">
+        <button type="submit" class="btn btn-primary">Cari</button>
+        <?php if (!empty($keyword)): ?>
+            <a href="/events" class="btn btn-outline-secondary">Reset</a>
+        <?php endif; ?>
+    </div>
+</form>
+
 <?php if (empty($events)): ?>
     <div class="card p-5 text-center text-muted">
         <i class="bi bi-calendar-x fs-1 mb-2"></i>
-        <div>Belum ada acara yang tersedia.</div>
+        <?php if (!empty($keyword)): ?>
+            <div>Tidak ada acara yang cocok dengan pencarian "<strong><?= esc($keyword) ?></strong>".</div>
+        <?php else: ?>
+            <div>Belum ada acara yang tersedia.</div>
+        <?php endif; ?>
     </div>
 <?php else: ?>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">

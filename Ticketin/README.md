@@ -274,7 +274,7 @@ Fitur: registrasi customer, login email/password, logout, hashing password (`pas
 
 ### 7.2 Katalog Acara (Customer Portal)
 
-Fitur: homepage dengan hero banner gradien, strip keunggulan layanan, daftar acara terpublikasi dengan poster, badge jadwal/lokasi, harga mulai, halaman katalog acara, serta detail acara dengan kategori tiket, sisa stok, dan tombol pesan yang terhubung langsung ke form booking.
+Fitur: homepage dengan hero banner gradien, strip keunggulan layanan, daftar acara terpublikasi dengan poster, badge jadwal/lokasi, harga mulai, halaman katalog acara dengan **search bar pencarian** (nama acara, lokasi, atau deskripsi) beserta tombol reset, serta detail acara dengan kategori tiket, sisa stok, dan tombol pesan yang terhubung langsung ke form booking.
 
 <p align="center">
   <img src="docs/screenshots/03-home.png" alt="Homepage" width="900">
@@ -346,7 +346,7 @@ Fitur: e-ticket diterbitkan setelah pembayaran terverifikasi dalam tampilan *tic
 
 ### 7.5 Dashboard Admin
 
-Fitur: total acara, kuota tiket, tiket terjual, pendapatan, transaksi terbaru, dan aksi cepat.
+Fitur: total acara, kuota tiket, tiket terjual, pendapatan, transaksi terbaru (dengan tabel responsif pada layar mobile), dan aksi cepat.
 
 <p align="center">
   <img src="docs/screenshots/11-admin-dashboard.png" alt="Dashboard Admin" width="900">
@@ -358,7 +358,7 @@ Fitur: total acara, kuota tiket, tiket terjual, pendapatan, transaksi terbaru, d
 
 ### 7.6 Manajemen Pengguna
 
-Fitur: CRUD pengguna, role, status aktif/nonaktif, dan proteksi agar admin tidak menghapus dirinya sendiri.
+Fitur: CRUD pengguna, role, status aktif/nonaktif, edit pengguna tanpa wajib mengubah password, notifikasi error validasi pada form, dan proteksi agar admin tidak menghapus dirinya sendiri.
 
 <p align="center">
   <img src="docs/screenshots/12-admin-users.png" alt="Manajemen Pengguna" width="900">
@@ -370,7 +370,7 @@ Fitur: CRUD pengguna, role, status aktif/nonaktif, dan proteksi agar admin tidak
 
 ### 7.7 Manajemen Acara & Kategori Tiket
 
-Fitur: CRUD acara, kategori acara, jadwal, lokasi, status publikasi, upload poster (validasi MIME + nama acak), kategori tiket, harga, kuota, batas pembelian, dan periode penjualan.
+Fitur: CRUD acara (oleh Super Admin maupun Event Organizer untuk acara miliknya), kategori acara, jadwal, lokasi, status publikasi, upload poster (validasi MIME + nama acak), kategori tiket, harga, kuota, batas pembelian, dan periode penjualan.
 
 <p align="center">
   <img src="docs/screenshots/13-admin-events.png" alt="Manajemen Acara" width="900">
@@ -402,7 +402,7 @@ Fitur: daftar pembayaran, status pembayaran/booking, verifikasi manual oleh Supe
 
 ### 7.9 Laporan
 
-Fitur: laporan penjualan (total pendapatan, jumlah pemesanan, per acara, per kategori), daftar peserta per acara, dan rekap kehadiran/check-in.
+Fitur: laporan penjualan (total pendapatan, jumlah pemesanan, per acara, per kategori) beserta **unduh laporan penjualan PDF** (`GET /admin/reports/sales/pdf`) sesuai filter tanggal menggunakan Dompdf, daftar peserta per acara, dan rekap kehadiran/check-in.
 
 <p align="center">
   <img src="docs/screenshots/16-reports-sales.png" alt="Laporan Penjualan" width="900">
@@ -647,10 +647,10 @@ Catatan: HTTPS dan `forceGlobalSecureRequests` wajib diaktifkan pada lingkungan 
 
 1. **Payment gateway masih simulasi**; belum terhubung ke Midtrans/Xendit secara langsung.
 2. **Belum ada email/WhatsApp** untuk pengiriman e-ticket otomatis.
-3. **Laporan belum dapat diexport** ke PDF/Excel (kecuali e-ticket PDF).
+3. **Export laporan masih terbatas**: laporan penjualan sudah dapat diunduh ke PDF (Dompdf), sedangkan export Excel maupun PDF untuk laporan peserta dan kehadiran belum tersedia.
 4. **Belum ada halaman lupa/reset password, profil customer, dan ubah password.**
 5. **Belum ada halaman admin untuk daftar booking, daftar e-ticket, dan pengaturan aplikasi.**
-6. **Pencarian/filter acara** belum tersedia pada katalog.
+6. **Filter lanjutan katalog acara**: pencarian kata kunci sudah tersedia di `/events`, sedangkan filter kategori/tanggal dan pagination belum tersedia.
 7. **`activity_logs` dan `event_officers`** sudah ada di skema tetapi belum digunakan di UI.
 8. **Chart.js dan DataTables** belum diintegrasikan; dashboard masih berupa kartu statistik dan tabel HTML.
 9. **Unit/integration test** untuk modul bisnis belum dibuat.
@@ -660,9 +660,9 @@ Catatan: HTTPS dan `forceGlobalSecureRequests` wajib diaktifkan pada lingkungan 
 
 - Integrasikan payment gateway resmi dengan webhook tervalidasi signature.
 - Tambahkan queue/email service untuk pengiriman e-ticket dan notifikasi.
-- Tambahkan export PDF/Excel menggunakan Dompdf + PhpSpreadsheet.
+- Tambahkan export Excel (PhpSpreadsheet) dan export PDF untuk laporan peserta serta kehadiran.
 - Implementasikan reset password berbasis token dan verifikasi email.
-- Tambahkan pencarian, filter kategori/tanggal, dan pagination pada katalog acara.
+- Tambahkan filter kategori/tanggal serta pagination pada katalog acara.
 - Gunakan Chart.js untuk grafik penjualan dan DataTables untuk tabel admin.
 - Implementasikan audit trail pada `activity_logs` dan penugasan officer pada `event_officers`.
 - Tambahkan unit test (BookingService, PaymentService, TicketService) dan integration test.

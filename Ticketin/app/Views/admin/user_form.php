@@ -16,8 +16,8 @@
                         <input type="email" name="email" class="form-control" required value="<?= old('email', $user['email'] ?? '') ?>">
                     </div>
                     <div class="mb-3">
-                        <label class="form-label">Password <?= $user ? '(kosongkan jika tidak diubah)' : '' ?></label>
-                        <input type="password" name="password" class="form-control" <?= $user ? '' : 'required' ?>>
+                        <label class="form-label">Password <?= $user ? '(kosongkan jika tidak diubah)' : '(minimal 6 karakter)' ?></label>
+                        <input type="password" name="password" class="form-control" minlength="6" <?= $user ? '' : 'required' ?>>
                     </div>
                     <div class="mb-3">
                         <label class="form-label">Nomor Telepon</label>

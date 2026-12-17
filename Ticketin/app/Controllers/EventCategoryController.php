@@ -62,11 +62,15 @@ class EventCategoryController extends BaseController
             return redirect()->back()->withInput()->with('errors', $this->validator->getErrors());
         }
 
-        $model->update($id, [
+        $updated = $model->update($id, [
+            'id'            => $id,
             'category_name' => $this->request->getPost('category_name'),
             'description'   => $this->request->getPost('description'),
             'updated_at'    => date('Y-m-d H:i:s'),
         ]);
+        if (!$updated) {
+            return redirect()->back()->withInput()->with('errors', $model->errors());
+        }
 
         return redirect()->to('/admin/event-categories')->with('success', 'Kategori acara diperbarui.');
     }

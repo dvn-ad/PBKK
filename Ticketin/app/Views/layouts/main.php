@@ -201,10 +201,11 @@
         }
 
         .stat-number {
-            font-size: 1.9rem;
+            font-size: clamp(1.35rem, 2.5vw, 1.9rem);
             font-weight: 800;
             color: var(--primary);
             line-height: 1.1;
+            overflow-wrap: anywhere;
         }
 
         .stat-label {
@@ -416,10 +417,11 @@
             <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
         </div>
     <?php endif; ?>
-    <?php if (isset($errors) && is_array($errors)): ?>
+    <?php $validationErrors = $errors ?? session()->getFlashdata('errors'); ?>
+    <?php if (!empty($validationErrors) && is_array($validationErrors)): ?>
         <div class="alert alert-danger border-0 shadow-sm alert-dismissible fade show">
             <ul class="mb-0">
-                <?php foreach ($errors as $field => $msg): ?>
+                <?php foreach ($validationErrors as $field => $msg): ?>
                     <li><?= esc($msg) ?></li>
                 <?php endforeach; ?>
             </ul>

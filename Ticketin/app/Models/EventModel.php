@@ -18,6 +18,7 @@ class EventModel extends Model
     protected $useTimestamps = true;
 
     protected $validationRules = [
+        'id'          => 'permit_empty|is_natural_no_zero',
         'event_name'  => 'required|max_length[200]',
         'slug'        => 'required|max_length[200]|is_unique[events.slug,id,{id}]',
         'category_id' => 'required|integer',
@@ -27,10 +28,17 @@ class EventModel extends Model
         'status'      => 'required|in_list[draft,published,archived]',
     ];
 
-    public function getPublished()
+    public function getPublished(?string $keyword = null)
     {
-        return $this->where('status', 'published')
-            ->orderBy('event_date', 'ASC')
+        $this->where('status', 'published');
+        if ($keyword !== null && $keyword !== '') {
+            $this->groupStart()
+                ->like('event_name', $keyword)
+                ->orLike('venue', $keyword)
+                ->orLike('description', $keyword)
+                ->groupEnd();
+        }
+        return $this->orderBy('event_date', 'ASC')
             ->findAll();
     }
 
@@ -46,7 +54,8 @@ class EventModel extends Model
         $builder = $this->builder()
             ->select('events.*, event_categories.category_name, users.name as organizer_name')
             ->join('event_categories', 'event_categories.id = events.category_id', 'left')
-            ->join('users', 'users.id = events.organizer_id', 'left');
+            ->join('users', 'users.id = events.organizer_id', 'left')
+            ->where('events.deleted_at', null);
         if ($eventId !== null) {
             $builder->where('events.id', $eventId);
         }

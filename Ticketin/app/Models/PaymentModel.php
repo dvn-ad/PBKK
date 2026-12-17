@@ -17,6 +17,7 @@ class PaymentModel extends Model
     protected $useTimestamps = true;
 
     protected $validationRules = [
+        'id'               => 'permit_empty|is_natural_no_zero',
         'booking_id'       => 'required|integer',
         'payment_reference'=> 'required|max_length[100]|is_unique[payments.payment_reference,id,{id}]',
         'payment_method'   => 'required|max_length[50]',

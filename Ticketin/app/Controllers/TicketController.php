@@ -95,7 +95,8 @@ class TicketController extends BaseController
             return redirect()->back()->withInput()->with('errors', $this->validator->getErrors());
         }
 
-        $ticketModel->update($id, [
+        $updated = $ticketModel->update($id, [
+            'event_id'      => $ticket['event_id'],
             'ticket_name'   => $this->request->getPost('ticket_name'),
             'price'         => $this->request->getPost('price'),
             'quota'         => $this->request->getPost('quota'),
@@ -105,6 +106,9 @@ class TicketController extends BaseController
             'status'        => $this->request->getPost('status'),
             'updated_at'    => date('Y-m-d H:i:s'),
         ]);
+        if (!$updated) {
+            return redirect()->back()->withInput()->with('errors', $ticketModel->errors());
+        }
 
         return redirect()->to("/admin/events/{$ticket['event_id']}/tickets")->with('success', 'Kategori tiket diperbarui.');
     }

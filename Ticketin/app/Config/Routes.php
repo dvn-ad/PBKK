@@ -83,6 +83,7 @@ $routes->group('admin', ['filter' => 'auth'], static function ($routes) {
         // Reports
         $routes->get('reports', 'ReportController::index');
         $routes->get('reports/sales', 'ReportController::sales');
+        $routes->get('reports/sales/pdf', 'ReportController::salesPdf');
         $routes->get('reports/attendees', 'ReportController::attendees');
         $routes->get('reports/attendees/(:num)', 'ReportController::attendees/$1');
         $routes->get('reports/attendance', 'ReportController::attendance');

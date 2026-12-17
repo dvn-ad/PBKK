@@ -51,7 +51,7 @@ class UsersController extends BaseController
         }
 
         $userModel = new UserModel();
-        $userModel->insert([
+        $inserted = $userModel->insert([
             'role_id'   => $this->request->getPost('role_id'),
             'name'      => $this->request->getPost('name'),
             'email'     => $this->request->getPost('email'),
@@ -61,6 +61,10 @@ class UsersController extends BaseController
             'created_at'=> date('Y-m-d H:i:s'),
             'updated_at'=> date('Y-m-d H:i:s'),
         ]);
+
+        if (!$inserted) {
+            return redirect()->back()->withInput()->with('errors', $userModel->errors());
+        }
 
         return redirect()->to('/admin/users')->with('success', 'Pengguna ditambahkan.');
     }
@@ -94,7 +98,22 @@ class UsersController extends BaseController
             throw \CodeIgniter\Exceptions\PageNotFoundException::forPageNotFound();
         }
 
+        $validationRules = [
+            'name'     => 'required|max_length[100]',
+            'email'    => 'required|valid_email|max_length[150]|is_unique[users.email,id,' . $id . ']',
+            'phone'    => 'permit_empty|max_length[20]',
+            'role_id'  => 'required|integer',
+            'status'   => 'required|in_list[active,inactive]',
+        ];
+        if ($this->request->getPost('password')) {
+            $validationRules['password'] = 'min_length[6]';
+        }
+        if (!$this->validate($validationRules)) {
+            return redirect()->back()->withInput()->with('errors', $this->validator->getErrors());
+        }
+
         $data = [
+            'id'       => $id,
             'name'     => $this->request->getPost('name'),
             'email'    => $this->request->getPost('email'),
             'phone'    => $this->request->getPost('phone'),
@@ -106,7 +125,9 @@ class UsersController extends BaseController
             $data['password'] = password_hash($this->request->getPost('password'), PASSWORD_DEFAULT);
         }
 
-        $userModel->update($id, $data);
+        if (!$userModel->update($id, $data)) {
+            return redirect()->back()->withInput()->with('errors', $userModel->errors());
+        }
         return redirect()->to('/admin/users')->with('success', 'Pengguna diperbarui.');
     }
 
@@ -115,7 +136,13 @@ class UsersController extends BaseController
         if (session()->get('role_name') !== 'Super Admin') {
             return redirect()->to('/dashboard');
         }
+        if ($id === (int) session()->get('user_id')) {
+            return redirect()->to('/admin/users')->with('error', 'Tidak dapat menghapus akun sendiri.');
+        }
         $userModel = new UserModel();
+        if (!$userModel->find($id)) {
+            throw \CodeIgniter\Exceptions\PageNotFoundException::forPageNotFound();
+        }
         $userModel->delete($id);
         return redirect()->to('/admin/users')->with('success', 'Pengguna dihapus.');
     }

@@ -13,13 +13,15 @@ class EventController extends BaseController
     {
         $eventModel = new EventModel();
         $ticketModel = new \App\Models\TicketCategoryModel();
-        $events = $eventModel->getPublished();
+        $keyword = trim((string) ($this->request->getGet('q') ?? ''));
+        $events = $eventModel->getPublished($keyword !== '' ? $keyword : null);
         foreach ($events as &$event) {
             $event['ticket_categories'] = $ticketModel->getByEvent($event['id']);
         }
         return view('events/index', [
             'title' => 'Daftar Acara - TIKETIN',
             'events' => $events,
+            'keyword' => $keyword,
         ]);
     }
 
@@ -162,7 +164,8 @@ class EventController extends BaseController
             $poster = $newPoster;
         }
 
-        $eventModel->update($id, [
+        $updated = $eventModel->update($id, [
+            'id'            => $id,
             'category_id'   => $this->request->getPost('category_id'),
             'event_name'    => $this->request->getPost('event_name'),
             'slug'          => $slug,
@@ -177,14 +180,27 @@ class EventController extends BaseController
             'updated_at'    => date('Y-m-d H:i:s'),
         ]);
 
+        if (!$updated) {
+            return redirect()->back()->withInput()->with('errors', $eventModel->errors());
+        }
+
         return redirect()->to('/admin/events')->with('success', 'Acara diperbarui.');
     }
 
     public function delete(int $id)
     {
-        $this->requireRole(['Super Admin']);
+        $this->requireRole(['Super Admin', 'Event Organizer']);
         $eventModel = new EventModel();
-        $eventModel->delete($id);
+        $event = $eventModel->find($id);
+        if (!$event) {
+            throw \CodeIgniter\Exceptions\PageNotFoundException::forPageNotFound();
+        }
+        if (session()->get('role_name') !== 'Super Admin' && $event['organizer_id'] != session()->get('user_id')) {
+            return redirect()->to('/admin/events')->with('error', 'Bukan acara Anda.');
+        }
+        if (!$eventModel->delete($id)) {
+            return redirect()->to('/admin/events')->with('error', 'Gagal menghapus acara.');
+        }
         return redirect()->to('/admin/events')->with('success', 'Acara dihapus.');
     }
 
